@@ -1,0 +1,1580 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xmlns="http://www.loc.gov/standards/alto/ns-v4#"
+      xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>liv-06-150.jpg</fileName>
+      
+    </sourceImageInformation>
+  </Description>
+  
+  <Tags>
+    <OtherTag ID="BT6664" LABEL="text" DESCRIPTION="block type text"/><OtherTag ID="BT4" LABEL="Illustration" DESCRIPTION="block type Illustration"/><OtherTag ID="BT3" LABEL="Commentary" DESCRIPTION="block type Commentary"/><OtherTag ID="BT2" LABEL="Main" DESCRIPTION="block type Main"/><OtherTag ID="BT1" LABEL="Title" DESCRIPTION="block type Title"/>
+    <OtherTag ID="LT2260" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  
+  <Layout>
+    <Page WIDTH="3507"
+          HEIGHT="2480"
+          PHYSICAL_IMG_NR="10"
+          ID="eSc_dummypage_">
+      <PrintSpace HPOS="0"
+                  VPOS="0"
+                  WIDTH="3507"
+                  HEIGHT="2480">
+        
+        <TextBlock HPOS="214"
+                   VPOS="297"
+                   WIDTH="1403"
+                   HEIGHT="2121"
+                   ID="eSc_textblock_50c03eba"
+                   TAGREFS="BT6664">
+          <Shape><Polygon POINTS="248 297 1490 308 1518 319 1524 389 1617 435 1617 472 1551 496 1535 560 1490 606 1490 682 1535 710 1540 753 1529 781 1479 799 1502 837 1490 952 1524 1128 1541 1157 1601 1168 1606 1205 1524 1240 1535 1365 1496 1514 1408 1543 1463 1685 1540 1730 1540 1883 1518 1922 1369 1950 1404 2017 1507 2039 1524 2081 1463 2120 1139 2149 1194 2171 1490 2193 1551 2259 1551 2318 1327 2335 1253 2390 1019 2390 963 2418 214 2406 220 1003 231 314 248 297"/></Shape>
+          
+          
+          <TextLine ID="eSc_line_fc01ee13"
+                    TAGREFS="LT2260"
+                    BASELINE="239 323 1496 341" 
+                    HPOS="239"
+                    VPOS="297"
+                    WIDTH="1257"
+                    HEIGHT="63">
+            <Shape><Polygon POINTS="308 297 294 297 281 297 267 297 253 297 239 303 239 323 239 341 596 341 607 344 624 349 625 349 626 349 661 345 679 343 722 345 818 352 819 352 949 348 985 347 1010 348 1110 356 1112 356 1113 356 1138 349 1153 356 1154 356 1303 359 1304 359 1375 352 1398 360 1400 360 1401 360 1495 352 1496 341 1495 318 318 297 308 297"/></Shape>
+	    <String CONTENT="heres. mas se alcuns om fai plusors heres, tuig de_uunt es_s_er"
+                    HPOS="239"
+                    VPOS="297"
+                    WIDTH="1257"
+                    HEIGHT="63"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_e7463fd8"
+                    TAGREFS="LT2260"
+                    BASELINE="239 362 1477 378" 
+                    HPOS="238"
+                    VPOS="333"
+                    WIDTH="1239"
+                    HEIGHT="59">
+            <Shape><Polygon POINTS="239 362 238 373 257 381 259 381 260 381 343 376 465 384 467 384 626 380 635 380 644 380 790 388 792 388 844 383 851 383 852 383 861 389 862 389 864 389 865 389 943 384 957 384 959 385 965 391 967 391 968 391 1474 392 1477 378 1475 356 1375 356 1371 354 1357 348 1355 348 1354 348 1182 349 1094 351 1074 348 1048 344 1047 344 919 345 764 347 755 343 751 340 749 340 748 340 719 341 658 345 651 340 650 338 649 338 647 338 646 338 621 340 549 344 460 337 445 336 443 336 432 336 359 341 239 333 239 362"/></Shape>
+	    <String CONTENT="he_r_es egalme_n_t, sil morz non diss nominadament, de cal part"
+                    HPOS="238"
+                    VPOS="333"
+                    WIDTH="1239"
+                    HEIGHT="59"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_afd70ba0"
+                    TAGREFS="LT2260"
+                    BASELINE="241 398 1515 418" 
+                    HPOS="239"
+                    VPOS="372"
+                    WIDTH="1276"
+                    HEIGHT="57">
+            <Shape><Polygon POINTS="241 398 239 407 267 416 268 416 999 420 1008 428 1010 428 1011 428 1089 429 1091 429 1514 428 1515 418 1515 395 1153 384 1152 384 1037 388 1005 388 999 387 975 381 974 381 972 381 931 387 921 387 914 385 887 380 886 380 843 385 835 385 822 384 749 377 748 377 519 380 507 380 500 380 377 372 376 372 241 376 241 398"/></Shape>
+	    <String CONTENT="cadauns fos heres_, car adunc aco de_u esser ten_gut que diss lo"
+                    HPOS="239"
+                    VPOS="372"
+                    WIDTH="1276"
+                    HEIGHT="57"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_dbf5a52b"
+                    
+                    BASELINE="242 440 1511 460" 
+                    HPOS="239"
+                    VPOS="405"
+                    WIDTH="1270"
+                    HEIGHT="66">
+            <Shape><Polygon POINTS="241 438 239 450 1505 471 1509 458 1507 425 241 405 241 438"/></Shape>
+	    <String CONTENT="defuncz, mas / en aital guisa que cadauns aia la falcidia, se"
+                    HPOS="239"
+                    VPOS="405"
+                    WIDTH="1270"
+                    HEIGHT="66"
+                    WC="0.977293222654061"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_789590de"
+                    TAGREFS="LT2260"
+                    BASELINE="241 471 1488 493" 
+                    HPOS="239"
+                    VPOS="442"
+                    WIDTH="1249"
+                    HEIGHT="67">
+            <Shape><Polygon POINTS="241 471 239 480 398 493 399 493 449 486 472 494 474 494 475 494 525 487 552 494 553 494 555 494 855 493 866 501 868 501 869 501 870 501 937 494 948 502 949 502 950 502 952 502 1045 497 1238 507 1240 507 1241 507 1242 507 1252 500 1267 508 1269 508 1339 509 1340 509 1342 509 1366 502 1485 502 1488 493 1485 467 1412 469 1376 464 1351 461 1350 461 1349 461 1342 464 1332 468 1320 464 1307 460 1306 460 1304 460 1281 462 1255 467 1183 461 1098 456 1096 456 1059 460 1036 462 1030 460 1022 454 1021 454 1019 454 1018 454 972 458 943 461 935 458 923 453 921 453 920 453 786 456 724 457 720 456 709 450 708 450 706 450 639 454 624 454 621 454 613 447 611 447 610 447 609 447 580 453 573 454 569 453 553 446 552 446 551 446 522 451 515 453 508 451 471 445 469 445 423 450 414 451 412 450 396 445 395 445 394 445 312 449 308 449 297 442 296 442 294 442 293 442 241 447 241 471"/></Shape>
+	    <String CONTENT="ill su_n_t_ fill del mort. e se ill sunt estraing, non_ de_u es_-"
+                    HPOS="239"
+                    VPOS="442"
+                    WIDTH="1249"
+                    HEIGHT="67"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c4e20232"
+                    TAGREFS="LT2260"
+                    BASELINE="242 508 1529 527" 
+                    HPOS="241"
+                    VPOS="486"
+                    WIDTH="1288"
+                    HEIGHT="62">
+            <Shape><Polygon POINTS="242 508 241 519 365 529 366 529 598 526 614 535 615 535 617 535 618 535 686 527 730 535 731 535 733 535 749 529 815 535 817 535 945 531 1000 541 1001 541 1067 533 1085 542 1087 542 1088 542 1147 534 1158 542 1160 542 1161 542 1253 545 1255 545 1400 538 1435 548 1437 548 1438 548 1528 538 1529 527 1528 505 242 486 242 508"/></Shape>
+	    <String CONTENT="s_er cargaz del depte del defunc oltra las tres parz d&#x27;aqu_e_l-"
+                    HPOS="241"
+                    VPOS="486"
+                    WIDTH="1288"
+                    HEIGHT="62"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_58b55388"
+                    TAGREFS="LT2260"
+                    BASELINE="239 545 1471 566" 
+                    HPOS="238"
+                    VPOS="516"
+                    WIDTH="1233"
+                    HEIGHT="65">
+            <Shape><Polygon POINTS="239 545 238 556 322 566 323 566 376 560 403 567 405 567 406 567 465 562 468 562 485 569 486 569 487 569 544 563 549 563 716 564 719 567 731 573 733 573 734 573 774 567 782 567 792 569 840 574 1468 581 1471 566 1471 545 1430 535 1428 535 1390 542 1377 534 1376 534 1375 534 1373 534 1321 541 1315 541 1307 541 1211 531 1209 531 1168 537 1160 538 1158 537 1150 531 1149 531 1147 531 1146 531 1094 535 1076 537 1070 535 1052 529 1051 529 1050 529 1011 534 996 535 990 533 978 527 976 527 975 527 917 531 897 533 877 530 841 526 840 526 839 526 828 530 818 533 808 529 797 524 796 524 795 524 767 529 742 531 737 527 733 524 731 524 730 524 728 524 629 524 449 526 434 520 429 519 428 519 427 519 399 519 288 523 239 516 239 545"/></Shape>
+	    <String CONTENT="la partida que ill ant en la heretat. §4. e_d_ adonc, cant ill"
+                    HPOS="238"
+                    VPOS="516"
+                    WIDTH="1233"
+                    HEIGHT="65"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_45e0e6b0"
+                    TAGREFS="LT2260"
+                    BASELINE="239 584 1453 602" 
+                    HPOS="238"
+                    VPOS="562"
+                    WIDTH="1215"
+                    HEIGHT="59">
+            <Shape><Polygon POINTS="239 584 238 593 259 604 260 604 333 606 334 606 387 597 518 597 544 607 545 607 547 607 593 600 644 607 646 607 937 606 948 613 949 613 950 613 952 613 1019 608 1080 617 1081 617 1127 608 1360 621 1361 621 1452 611 1453 602 1452 580 934 573 930 571 892 564 891 564 818 570 804 570 788 569 705 562 239 562 239 584"/></Shape>
+	    <String CONTENT="su_n_t_ plusor here: se alcuns d&#x27;els non pr_en_ sa part pe_r_ aco"
+                    HPOS="238"
+                    VPOS="562"
+                    WIDTH="1215"
+                    HEIGHT="59"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9f4a92b8"
+                    TAGREFS="LT2260"
+                    BASELINE="238 621 1470 640" 
+                    HPOS="237"
+                    VPOS="597"
+                    WIDTH="1233"
+                    HEIGHT="56">
+            <Shape><Polygon POINTS="238 621 237 633 243 639 245 639 246 639 248 639 319 633 355 640 356 640 358 640 377 635 584 636 593 644 595 644 596 644 598 644 665 639 676 646 677 646 679 646 680 646 734 640 773 647 1467 653 1470 640 1468 613 238 597 238 621"/></Shape>
+	    <String CONTENT="que el non uol o que el non pot, aquella partida sera delz"
+                    HPOS="237"
+                    VPOS="597"
+                    WIDTH="1233"
+                    HEIGHT="56"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_92f561fb"
+                    TAGREFS="LT2260"
+                    BASELINE="237 658 1176 672" 
+                    HPOS="235"
+                    VPOS="629"
+                    WIDTH="941"
+                    HEIGHT="61">
+            <Shape><Polygon POINTS="237 658 235 669 265 677 267 677 268 677 567 677 650 677 702 680 800 686 801 686 839 683 879 680 887 684 894 687 895 687 897 687 917 684 945 682 1174 690 1176 672 1175 650 1022 640 1021 640 1019 640 993 647 990 647 985 646 957 639 956 639 954 639 953 639 939 646 938 646 807 646 806 644 799 637 799 636 797 636 796 636 795 636 741 643 737 643 733 643 706 636 705 636 704 636 558 640 536 640 534 640 519 632 518 632 516 632 467 639 461 639 447 639 303 629 301 629 237 635 237 658"/></Shape>
+	    <String CONTENT="altres pe_r_ tal part cum ill an en la heretat."
+                    HPOS="235"
+                    VPOS="629"
+                    WIDTH="941"
+                    HEIGHT="61"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_8536a617"
+                    TAGREFS="LT2260"
+                    BASELINE="234 732 1530 749" 
+                    HPOS="232"
+                    VPOS="705"
+                    WIDTH="1298"
+                    HEIGHT="63">
+            <Shape><Polygon POINTS="234 732 232 746 337 746 340 746 367 756 369 756 370 757 423 757 423 756 424 756 440 748 442 748 445 748 476 757 478 757 558 759 559 759 599 750 629 750 682 750 700 760 701 760 702 760 811 753 883 763 884 763 1084 756 1091 756 1099 756 1314 768 1315 768 1529 760 1530 749 1530 726 1485 717 1484 717 1433 723 1423 724 1419 723 1398 716 1397 716 1395 716 1331 721 1314 723 1304 721 1271 715 1270 715 1194 720 1179 720 1146 719 988 710 986 710 985 710 963 716 956 717 948 716 930 710 928 710 927 710 898 715 880 717 778 717 770 713 756 708 755 708 753 708 709 712 679 715 673 712 665 706 664 706 662 706 661 706 622 710 595 713 553 709 507 705 234 705 234 732"/></Shape>
+	    <String CONTENT="XLV. ai_c_i_ di_t_z_, en cal guisa om pot faire eret d&#x27;altr_e_ ab rete-"
+                    HPOS="232"
+                    VPOS="705"
+                    WIDTH="1298"
+                    HEIGHT="63"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1d8ccc1c"
+                    TAGREFS="LT2260"
+                    BASELINE="361 770 509 772" 
+                    HPOS="359"
+                    VPOS="749"
+                    WIDTH="150"
+                    HEIGHT="40">
+            <Shape><Polygon POINTS="361 770 359 785 507 789 509 772 508 752 361 749 361 770"/></Shape>
+	    <String CONTENT="nement."
+                    HPOS="359"
+                    VPOS="749"
+                    WIDTH="150"
+                    HEIGHT="40"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_7bcb838f"
+                    TAGREFS="LT2260"
+                    BASELINE="237 845 1489 859" 
+                    HPOS="235"
+                    VPOS="814"
+                    WIDTH="1254"
+                    HEIGHT="62">
+            <Shape><Polygon POINTS="237 845 235 859 1037 865 1044 866 1113 873 1114 873 1185 868 1189 868 1193 868 1259 874 1260 874 1311 869 1364 876 1365 876 1488 869 1489 859 1489 836 1218 823 1216 823 1185 830 1180 830 1179 830 1171 823 1169 823 1168 823 1167 823 1062 828 1019 829 968 826 886 821 884 821 883 821 872 825 862 828 818 823 788 821 786 821 785 821 778 822 766 826 751 822 737 818 735 818 734 818 709 822 686 825 490 825 237 814 237 845"/></Shape>
+	    <String CONTENT="§1. pois que nos auem dig, en cal guisa om pot faire ered pu-"
+                    HPOS="235"
+                    VPOS="814"
+                    WIDTH="1254"
+                    HEIGHT="62"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_bb702b46"
+                    TAGREFS="LT2260"
+                    BASELINE="232 880 1474 895" 
+                    HPOS="231"
+                    VPOS="858"
+                    WIDTH="1243"
+                    HEIGHT="55">
+            <Shape><Polygon POINTS="232 880 231 890 584 903 585 903 739 898 797 906 799 906 864 899 939 907 941 907 1019 901 1032 909 1033 909 1034 909 1036 909 1333 905 1387 913 1389 913 1473 905 1474 895 1474 873 232 858 232 880"/></Shape>
+	    <String CONTENT="rament, ara digam, en cal gu_i_sa om pot faire ered siz condi-"
+                    HPOS="231"
+                    VPOS="858"
+                    WIDTH="1243"
+                    HEIGHT="55"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d1838fb5"
+                    TAGREFS="LT2260"
+                    BASELINE="234 918 1430 932" 
+                    HPOS="232"
+                    VPOS="895"
+                    WIDTH="1198"
+                    HEIGHT="52">
+            <Shape><Polygon POINTS="232 928 713 942 715 942 785 936 786 936 1154 939 1157 941 1190 947 1191 947 1428 943 1430 932 1428 907 234 895 234 918"/></Shape>
+	    <String CONTENT="cion. §2. en aquesta gu_i_sa pot om faire d&#x27;altre sun hered"
+                    HPOS="232"
+                    VPOS="895"
+                    WIDTH="1198"
+                    HEIGHT="52"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_dc013338"
+                    TAGREFS="LT2260"
+                    BASELINE="235 953 1468 969" 
+                    HPOS="234"
+                    VPOS="928"
+                    WIDTH="1234"
+                    HEIGHT="52">
+            <Shape><Polygon POINTS="235 953 234 964 1466 980 1468 969 1467 947 1332 939 1331 939 1212 943 1179 943 1176 942 1160 935 1158 935 1157 935 1099 941 1084 942 921 941 919 938 910 932 909 932 908 932 906 932 828 936 803 938 789 936 746 930 745 930 694 935 673 936 661 934 633 928 235 928 235 953"/></Shape>
+	    <String CONTENT="sotz condicion: &quot;Peire. sias mos heres soz tal condicion, se"
+                    HPOS="234"
+                    VPOS="928"
+                    WIDTH="1234"
+                    HEIGHT="52"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9fe213d1"
+                    TAGREFS="LT2260"
+                    BASELINE="231 990 1486 1007" 
+                    HPOS="230"
+                    VPOS="961"
+                    WIDTH="1256"
+                    HEIGHT="62">
+            <Shape><Polygon POINTS="231 990 230 1004 1411 1023 1412 1023 1485 1016 1486 1007 1485 980 231 961 231 990"/></Shape>
+	    <String CONTENT="Fraga sera pr_e_sa entro ad un an o entro a dos&quot;. aquesta con-"
+                    HPOS="230"
+                    VPOS="961"
+                    WIDTH="1256"
+                    HEIGHT="62"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a86879e7"
+                    TAGREFS="LT2260"
+                    BASELINE="231 1027 1470 1044" 
+                    HPOS="230"
+                    VPOS="1003"
+                    WIDTH="1240"
+                    HEIGHT="59">
+            <Shape><Polygon POINTS="231 1027 230 1038 338 1047 340 1047 424 1041 436 1041 442 1041 479 1049 480 1049 819 1047 847 1047 848 1047 866 1055 868 1055 869 1055 1033 1049 1037 1049 1039 1049 1081 1058 1083 1058 1247 1052 1260 1060 1262 1060 1263 1060 1265 1060 1331 1054 1365 1062 1366 1062 1368 1062 1468 1054 1470 1044 1468 1020 231 1003 231 1027"/></Shape>
+	    <String CONTENT="dicions es appellada en latin &quot;casualis&quot;, pe_r_ aco que auenir"
+                    HPOS="230"
+                    VPOS="1003"
+                    WIDTH="1240"
+                    HEIGHT="59"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c8bc4863"
+                    TAGREFS="LT2260"
+                    BASELINE="232 1065 1507 1082" 
+                    HPOS="231"
+                    VPOS="1041"
+                    WIDTH="1276"
+                    HEIGHT="57">
+            <Shape><Polygon POINTS="232 1065 231 1080 1504 1098 1507 1082 1506 1056 232 1041 232 1065"/></Shape>
+	    <String CONTENT="pot, e de non e de_ hoc. e totas aquellas condicios que podunt"
+                    HPOS="231"
+                    VPOS="1041"
+                    WIDTH="1276"
+                    HEIGHT="57"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d0612b4b"
+                    TAGREFS="LT2260"
+                    BASELINE="230 1100 1504 1117" 
+                    HPOS="228"
+                    VPOS="1073"
+                    WIDTH="1276"
+                    HEIGHT="55">
+            <Shape><Polygon POINTS="230 1100 228 1110 259 1118 260 1118 261 1118 536 1116 547 1122 548 1122 549 1122 551 1122 851 1120 865 1127 866 1127 868 1128 1503 1128 1504 1117 1503 1093 230 1073 230 1100"/></Shape>
+	    <String CONTENT="auenir en doas guisas, si cum es aquella de sobre sunt appel-"
+                    HPOS="228"
+                    VPOS="1073"
+                    WIDTH="1276"
+                    HEIGHT="55"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b8fb5010"
+                    TAGREFS="LT2260"
+                    BASELINE="231 1136 1506 1153" 
+                    HPOS="230"
+                    VPOS="1110"
+                    WIDTH="1276"
+                    HEIGHT="62">
+            <Shape><Polygon POINTS="231 1136 230 1150 474 1160 475 1160 513 1154 525 1153 538 1154 587 1160 588 1160 785 1157 810 1157 813 1157 844 1164 846 1164 847 1164 864 1157 865 1157 868 1157 883 1165 884 1165 886 1165 917 1160 974 1166 975 1166 1041 1160 1044 1160 1047 1160 1080 1166 1081 1166 1369 1164 1398 1172 1400 1172 1401 1172 1504 1164 1506 1153 1504 1131 1401 1131 1397 1128 1376 1121 1375 1121 1373 1121 1223 1125 1211 1125 1202 1125 1128 1118 1127 1118 1099 1124 1087 1125 1037 1122 927 1116 926 1116 890 1120 868 1122 836 1120 790 1114 231 1110 231 1136"/></Shape>
+	    <String CONTENT="ladas casuals. &quot;condicions&quot; en latin zo es &quot;retenement&quot; en ro-"
+                    HPOS="230"
+                    VPOS="1110"
+                    WIDTH="1276"
+                    HEIGHT="62"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9f5b9853"
+                    TAGREFS="LT2260"
+                    BASELINE="230 1175 358 1175" 
+                    HPOS="230"
+                    VPOS="1151"
+                    WIDTH="128"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="230 1175 230 1190 358 1184 358 1175 358 1155 230 1151 230 1175"/></Shape>
+	    <String CONTENT="manz."
+                    HPOS="230"
+                    VPOS="1151"
+                    WIDTH="128"
+                    HEIGHT="39"
+                    WC="0.983430230617523"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b93623e9"
+                    TAGREFS="LT2260"
+                    BASELINE="227 1249 1496 1263" 
+                    HPOS="225"
+                    VPOS="1216"
+                    WIDTH="1271"
+                    HEIGHT="69">
+            <Shape><Polygon POINTS="227 1249 225 1262 325 1270 326 1270 327 1270 348 1264 374 1274 376 1274 377 1274 458 1268 480 1275 482 1275 483 1275 589 1267 626 1277 628 1277 629 1277 735 1268 952 1270 986 1281 988 1281 989 1281 1094 1273 1117 1282 1118 1282 1120 1282 1216 1277 1240 1284 1241 1284 1242 1284 1365 1278 1473 1285 1474 1285 1475 1285 1495 1275 1496 1263 1495 1230 1424 1237 1344 1228 1338 1228 1336 1228 1335 1228 1333 1228 1302 1237 1273 1230 1271 1230 1270 1230 1269 1230 1256 1237 1241 1228 1238 1226 1237 1226 1236 1226 1234 1226 1204 1228 1116 1235 978 1227 970 1227 968 1227 967 1227 941 1233 914 1227 895 1223 894 1223 876 1227 866 1228 864 1227 858 1222 857 1222 855 1222 854 1222 803 1226 748 1231 724 1226 702 1220 701 1220 700 1220 658 1226 626 1230 615 1226 604 1220 603 1220 602 1220 571 1226 551 1228 523 1224 475 1219 474 1219 472 1219 457 1224 451 1227 446 1224 434 1219 432 1219 431 1219 387 1224 363 1227 338 1224 274 1216 272 1216 227 1223 227 1249"/></Shape>
+	    <String CONTENT="XLVI. ai_c_i_ di_t_z_ d&#x27;aqu_e_la condiciun qu_e_ om apela &quot;potestatiua&quot;."
+                    HPOS="225"
+                    VPOS="1216"
+                    WIDTH="1271"
+                    HEIGHT="69"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_4dbbcc96"
+                    TAGREFS="LT2260"
+                    BASELINE="227 1322 1524 1340" 
+                    HPOS="225"
+                    VPOS="1290"
+                    WIDTH="1299"
+                    HEIGHT="68">
+            <Shape><Polygon POINTS="227 1322 225 1337 1521 1358 1524 1340 1524 1317 1493 1308 1492 1308 1490 1308 1440 1315 1424 1308 1423 1308 1422 1308 1265 1313 1225 1313 1220 1311 1211 1304 1209 1304 1208 1304 1207 1304 1169 1310 1168 1310 1165 1310 1123 1303 1121 1303 1067 1308 1043 1310 1033 1307 1015 1302 1014 1302 1012 1302 986 1306 971 1308 946 1306 908 1300 906 1300 881 1304 859 1307 625 1306 460 1295 424 1293 423 1293 409 1293 329 1300 227 1290 227 1322"/></Shape>
+	    <String CONTENT="altra condicions es que om appella &quot;potestatiua&quot;, zo es aquella"
+                    HPOS="225"
+                    VPOS="1290"
+                    WIDTH="1299"
+                    HEIGHT="68"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_19d05a2c"
+                    TAGREFS="LT2260"
+                    BASELINE="228 1361 1518 1379" 
+                    HPOS="227"
+                    VPOS="1333"
+                    WIDTH="1291"
+                    HEIGHT="62">
+            <Shape><Polygon POINTS="228 1361 227 1375 1515 1395 1518 1379 1517 1354 228 1333 228 1361"/></Shape>
+	    <String CONTENT="que es em poder e_d_ en l&#x27;arbire del hered de_ far o de laissar,"
+                    HPOS="227"
+                    VPOS="1333"
+                    WIDTH="1291"
+                    HEIGHT="62"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_7616117f"
+                    TAGREFS="LT2260"
+                    BASELINE="227 1398 1479 1412" 
+                    HPOS="227"
+                    VPOS="1376"
+                    WIDTH="1252"
+                    HEIGHT="55">
+            <Shape><Polygon POINTS="227 1398 227 1412 370 1412 376 1412 409 1420 410 1420 450 1413 453 1413 642 1413 643 1414 662 1423 664 1423 665 1424 760 1424 760 1423 762 1423 763 1423 773 1416 774 1416 781 1416 872 1423 873 1423 1160 1420 1179 1428 1180 1428 1182 1428 1218 1423 1226 1430 1227 1430 1229 1430 1354 1431 1355 1431 1478 1421 1479 1412 1478 1390 227 1376 227 1398"/></Shape>
+	    <String CONTENT="si cum es, si alcuns om fai sun hered d&#x27;altre en aqu_e_st rete-"
+                    HPOS="227"
+                    VPOS="1376"
+                    WIDTH="1252"
+                    HEIGHT="55"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_e7928dbe"
+                    TAGREFS="LT2260"
+                    BASELINE="225 1435 1502 1452" 
+                    HPOS="224"
+                    VPOS="1406"
+                    WIDTH="1278"
+                    HEIGHT="57">
+            <Shape><Polygon POINTS="225 1435 224 1448 1499 1463 1502 1452 1500 1430 1411 1421 1409 1421 1346 1427 1340 1427 1339 1427 1325 1420 1324 1420 1322 1420 1321 1420 1320 1420 1310 1427 1302 1427 1245 1420 1244 1420 1196 1426 1186 1426 1174 1424 1074 1414 1073 1414 996 1423 988 1423 986 1423 970 1413 968 1413 920 1413 919 1413 917 1413 916 1413 903 1421 902 1421 888 1421 735 1412 734 1412 633 1417 631 1417 629 1417 584 1409 582 1409 508 1416 505 1416 501 1416 438 1406 436 1406 435 1406 420 1413 410 1406 409 1406 407 1406 406 1406 225 1412 225 1435"/></Shape>
+	    <String CONTENT="neme_n_t: &quot;Peire, sias mos heres en tal condicion, se mi daras"
+                    HPOS="224"
+                    VPOS="1406"
+                    WIDTH="1278"
+                    HEIGHT="57"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_540758b6"
+                    TAGREFS="LT2260"
+                    BASELINE="227 1472 1484 1488" 
+                    HPOS="225"
+                    VPOS="1443"
+                    WIDTH="1259"
+                    HEIGHT="58">
+            <Shape><Polygon POINTS="227 1472 225 1483 1481 1501 1484 1488 1482 1464 1288 1456 1287 1456 1260 1461 1258 1461 1256 1461 1249 1454 1248 1454 1247 1454 1245 1454 1160 1460 1143 1460 1139 1459 1117 1453 1116 1453 1114 1453 1041 1459 1027 1459 1025 1459 1011 1452 1010 1452 1008 1452 854 1456 832 1456 828 1456 797 1449 796 1449 607 1453 573 1453 570 1453 560 1446 559 1446 558 1446 556 1446 384 1450 355 1450 352 1450 344 1443 343 1443 341 1443 340 1443 227 1448 227 1472"/></Shape>
+	    <String CONTENT=".C. sol. ad aital omen o se tu iras entro ad aital loc si cum"
+                    HPOS="225"
+                    VPOS="1443"
+                    WIDTH="1259"
+                    HEIGHT="58"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_801fa8ff"
+                    TAGREFS="LT2260"
+                    BASELINE="231 1510 577 1511" 
+                    HPOS="230"
+                    VPOS="1481"
+                    WIDTH="347"
+                    HEIGHT="45">
+            <Shape><Polygon POINTS="231 1510 230 1526 576 1526 577 1511 576 1490 457 1481 456 1481 454 1481 431 1488 424 1489 402 1488 344 1481 343 1481 311 1485 286 1489 231 1485 231 1510"/></Shape>
+	    <String CONTENT="es entro a Roma.&quot;."
+                    HPOS="230"
+                    VPOS="1481"
+                    WIDTH="347"
+                    HEIGHT="45"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_afe13308"
+                    TAGREFS="LT2260"
+                    BASELINE="221 1581 1408 1600" 
+                    HPOS="221"
+                    VPOS="1547"
+                    WIDTH="1187"
+                    HEIGHT="73">
+            <Shape><Polygon POINTS="221 1581 221 1596 369 1595 381 1600 392 1605 394 1605 395 1605 431 1602 465 1598 483 1602 497 1606 498 1606 500 1606 552 1603 636 1599 646 1606 650 1609 651 1609 653 1609 654 1609 700 1606 784 1602 807 1609 817 1612 818 1612 819 1612 866 1610 981 1605 993 1613 994 1614 996 1614 997 1614 1069 1616 1070 1616 1087 1614 1145 1607 1161 1616 1163 1616 1164 1616 1167 1616 1198 1609 1405 1620 1408 1600 1408 1573 1391 1565 1390 1565 1389 1565 1350 1572 1307 1563 1306 1563 1067 1567 920 1558 919 1558 917 1558 898 1565 888 1556 887 1556 886 1556 884 1556 811 1563 716 1555 715 1555 562 1559 537 1551 536 1551 534 1551 475 1558 454 1550 453 1550 451 1550 450 1550 424 1556 279 1547 278 1547 221 1554 221 1581"/></Shape>
+	    <String CONTENT="XLVII. ai_c_i_ ditz d&#x27;aqu_e_lla con_diciun qu_e_ om apela &quot;mixta&quot;."
+                    HPOS="221"
+                    VPOS="1547"
+                    WIDTH="1187"
+                    HEIGHT="73"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_147f5b72"
+                    TAGREFS="LT2260"
+                    BASELINE="221 1654 1437 1672" 
+                    HPOS="220"
+                    VPOS="1623"
+                    WIDTH="1217"
+                    HEIGHT="64">
+            <Shape><Polygon POINTS="221 1654 220 1667 474 1668 479 1671 500 1676 501 1676 502 1676 559 1672 574 1671 578 1672 593 1678 595 1678 596 1678 632 1672 638 1672 644 1672 688 1679 690 1679 928 1676 963 1676 964 1676 971 1683 972 1683 974 1683 975 1683 1012 1678 1014 1678 1015 1678 1076 1685 1077 1685 1149 1679 1154 1679 1163 1679 1256 1687 1258 1687 1435 1682 1437 1672 1437 1650 1376 1640 1375 1640 1095 1642 985 1642 979 1639 972 1634 971 1634 970 1634 705 1634 332 1634 221 1623 221 1654"/></Shape>
+	    <String CONTENT="altra condicions es appellada &quot;mixta&quot;, si cum es, se eu fasz"
+                    HPOS="220"
+                    VPOS="1623"
+                    WIDTH="1217"
+                    HEIGHT="64"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_7a6c48ea"
+                    TAGREFS="LT2260"
+                    BASELINE="221 1690 1455 1708" 
+                    HPOS="220"
+                    VPOS="1668"
+                    WIDTH="1235"
+                    HEIGHT="56">
+            <Shape><Polygon POINTS="221 1690 220 1701 341 1711 343 1711 383 1705 384 1705 1452 1724 1455 1708 1453 1682 221 1668 221 1690"/></Shape>
+	    <String CONTENT="d&#x27;alcun omen mon heres en tal condicion, se el pr_e_nra aital"
+                    HPOS="220"
+                    VPOS="1668"
+                    WIDTH="1235"
+                    HEIGHT="56"
+                    WC="0.973416647950157"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6217c6f2"
+                    TAGREFS="LT2260"
+                    BASELINE="221 1729 1518 1744" 
+                    HPOS="220"
+                    VPOS="1701"
+                    WIDTH="1298"
+                    HEIGHT="57">
+            <Shape><Polygon POINTS="221 1729 220 1740 928 1755 930 1755 1025 1749 1029 1749 1044 1756 1045 1756 1165 1758 1167 1758 1517 1753 1518 1744 1517 1722 221 1701 221 1729"/></Shape>
+	    <String CONTENT="femena a moiller. aquesta condicios es appellada pe_r_ aco &quot;mix-"
+                    HPOS="220"
+                    VPOS="1701"
+                    WIDTH="1298"
+                    HEIGHT="57"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_354965bb"
+                    TAGREFS="LT2260"
+                    BASELINE="223 1764 1536 1781" 
+                    HPOS="221"
+                    VPOS="1738"
+                    WIDTH="1315"
+                    HEIGHT="58">
+            <Shape><Polygon POINTS="223 1764 221 1775 281 1784 282 1784 636 1782 661 1789 662 1789 664 1789 1153 1789 1207 1796 1208 1796 1535 1792 1536 1781 1535 1758 223 1738 223 1764"/></Shape>
+	    <String CONTENT="ta&quot;, car ella non es tota em_ poder del heres que el la complis-"
+                    HPOS="221"
+                    VPOS="1738"
+                    WIDTH="1315"
+                    HEIGHT="58"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_11ccbe3a"
+                    TAGREFS="LT2260"
+                    BASELINE="223 1800 1455 1820" 
+                    HPOS="221"
+                    VPOS="1775"
+                    WIDTH="1234"
+                    HEIGHT="61">
+            <Shape><Polygon POINTS="223 1800 221 1813 1452 1836 1455 1820 1453 1798 1419 1789 1417 1789 1416 1789 1395 1796 1393 1796 1391 1796 1361 1788 1360 1788 1358 1788 1230 1793 1219 1793 1208 1793 1095 1784 1094 1784 1092 1784 1063 1791 1062 1791 1047 1791 801 1780 800 1780 632 1784 618 1784 615 1784 576 1775 574 1775 223 1777 223 1800"/></Shape>
+	    <String CONTENT="ca, mas una partida es en l&#x27;arbire de la femena; car ancara"
+                    HPOS="221"
+                    VPOS="1775"
+                    WIDTH="1234"
+                    HEIGHT="61"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d095022e"
+                    TAGREFS="LT2260"
+                    BASELINE="220 1839 1530 1858" 
+                    HPOS="219"
+                    VPOS="1807"
+                    WIDTH="1311"
+                    HEIGHT="66">
+            <Shape><Polygon POINTS="220 1839 219 1851 1528 1873 1530 1858 1530 1832 1518 1825 1517 1825 1515 1825 1514 1825 1437 1832 1249 1821 1248 1821 1172 1826 1157 1828 1136 1826 1067 1820 1066 1820 1043 1824 1037 1825 1034 1824 1023 1818 1022 1818 1021 1818 795 1820 596 1820 582 1814 578 1813 577 1813 576 1813 534 1813 410 1817 394 1810 388 1809 387 1809 385 1809 356 1810 264 1814 220 1807 220 1839"/></Shape>
+	    <String CONTENT="la uoilla el penre a moiller, non_ o pot far, se ella non o uol."
+                    HPOS="219"
+                    VPOS="1807"
+                    WIDTH="1311"
+                    HEIGHT="66"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9eb7fbe2"
+                    TAGREFS="LT2260"
+                    BASELINE="220 1873 1211 1890 1515 1887" 
+                    HPOS="219"
+                    VPOS="1851"
+                    WIDTH="1296"
+                    HEIGHT="59">
+            <Shape><Polygon POINTS="220 1873 219 1886 372 1897 373 1897 374 1897 398 1890 611 1899 613 1899 690 1894 755 1902 756 1902 819 1895 870 1904 872 1904 873 1904 894 1897 1007 1905 1008 1905 1010 1905 1037 1898 1039 1898 1052 1898 1446 1910 1448 1910 1514 1904 1515 1887 1514 1868 220 1851 220 1873"/></Shape>
+	    <String CONTENT="arrege_r_s ni el non pot es_s_er sos mariz, ancara o uoilla la fe-"
+                    HPOS="219"
+                    VPOS="1851"
+                    WIDTH="1296"
+                    HEIGHT="59"
+                    WC="0.963858306407928"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_e88ed55a"
+                    TAGREFS="LT2260"
+                    BASELINE="217 1912 679 1917" 
+                    HPOS="216"
+                    VPOS="1884"
+                    WIDTH="463"
+                    HEIGHT="51">
+            <Shape><Polygon POINTS="217 1912 216 1922 305 1931 307 1931 387 1926 406 1926 460 1926 461 1928 467 1933 467 1934 468 1934 469 1934 471 1935 542 1935 542 1934 544 1934 545 1934 545 1933 548 1930 551 1928 555 1930 560 1934 562 1934 563 1934 564 1934 677 1933 679 1917 679 1897 658 1888 657 1888 655 1888 476 1894 454 1894 449 1887 447 1887 447 1886 446 1886 445 1886 443 1886 405 1893 403 1893 310 1893 310 1891 300 1884 299 1884 297 1884 296 1884 217 1890 217 1912"/></Shape>
+	    <String CONTENT="mena, se el non_ o uol."
+                    HPOS="216"
+                    VPOS="1884"
+                    WIDTH="463"
+                    HEIGHT="51"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_df6abbf0"
+                    TAGREFS="LT2260"
+                    BASELINE="216 1985 1383 2001" 
+                    HPOS="214"
+                    VPOS="1955"
+                    WIDTH="1169"
+                    HEIGHT="66">
+            <Shape><Polygon POINTS="1380 1975 1231 1967 1230 1967 1197 1974 1194 1974 1193 1974 1176 1966 1175 1966 1174 1966 1138 1972 1136 1972 996 1972 994 1971 983 1964 982 1964 981 1964 979 1964 746 1967 701 1959 700 1959 698 1959 679 1966 584 1966 505 1956 504 1956 502 1956 501 1956 490 1963 471 1956 469 1956 468 1956 467 1956 445 1963 311 1955 310 1955 216 1960 216 1985 214 1996 314 2007 315 2007 376 2000 380 2000 381 2000 410 2010 412 2010 413 2011 474 2011 474 2010 475 2010 476 2010 487 2003 489 2001 493 2003 519 2011 520 2011 522 2011 646 2006 691 2004 782 2008 934 2017 935 2017 971 2012 999 2010 1346 2012 1380 2021 1383 2001 1383 1981 1380 1975"/></Shape>
+	    <String CONTENT="XLVIII. ai_c_i_ di_t_z_, cora li eres podun_t anar a la heretat."
+                    HPOS="214"
+                    VPOS="1955"
+                    WIDTH="1169"
+                    HEIGHT="66"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_f16ab899"
+                    TAGREFS="LT2260"
+                    BASELINE="219 2061 1511 2074" 
+                    HPOS="217"
+                    VPOS="2029"
+                    WIDTH="1294"
+                    HEIGHT="63">
+            <Shape><Polygon POINTS="1507 2048 1310 2040 1309 2040 1225 2044 1196 2046 1190 2044 1175 2039 1174 2039 1172 2039 1005 2041 868 2043 859 2039 855 2036 854 2036 852 2036 851 2036 850 2036 840 2039 828 2041 782 2037 734 2033 733 2033 636 2034 478 2039 373 2030 343 2029 341 2029 326 2030 274 2036 219 2029 219 2061 217 2074 1405 2092 1406 2092 1510 2085 1511 2074 1510 2052 1507 2048"/></Shape>
+	    <String CONTENT="§1. aquel om qui es instituiz heres, zo es ordenaz heres d&#x27;al-"
+                    HPOS="217"
+                    VPOS="2029"
+                    WIDTH="1294"
+                    HEIGHT="63"></String>
+          </TextLine>
+
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="1927"
+                   VPOS="165"
+                   WIDTH="1381"
+                   HEIGHT="2170"
+                   ID="eSc_textblock_fafe5bbc"
+                   TAGREFS="BT6664">
+          <Shape><Polygon POINTS="3180 165 3247 176 3242 268 3203 301 3303 352 3303 395 3210 422 3192 462 3214 512 3203 577 3247 622 3225 709 3181 727 3181 775 3214 826 3192 902 3231 964 3203 1139 3216 1157 3297 1162 3303 1211 3225 1240 3203 1427 3225 1585 3154 1658 3176 1691 3159 1773 3231 1796 3236 1894 3308 1923 3303 1960 3225 1972 3203 2203 3176 2225 2951 2241 2928 2265 2944 2318 2911 2335 1933 2329 1927 330 3071 319 3133 301 3128 242 3161 224 3161 170 3180 165"/></Shape>
+          
+          
+          <TextLine ID="eSc_line_fd017c57"
+                    TAGREFS="LT2260"
+                    BASELINE="1930 351 3201 345" 
+                    HPOS="1929"
+                    VPOS="316"
+                    WIDTH="1272"
+                    HEIGHT="54">
+            <Shape><Polygon POINTS="3031 319 3017 319 3004 319 2990 319 2976 319 2962 319 2948 319 2935 319 2921 321 2913 321 2897 323 2892 321 2880 321 2866 321 2864 321 2848 326 2667 326 2658 322 2645 322 2631 323 2618 323 2604 323 2590 323 2576 323 2563 323 2560 323 2498 326 2476 325 2466 325 2452 325 2439 325 2425 325 2411 325 2397 325 2383 325 2370 325 2356 325 2342 326 2328 326 2323 326 2315 326 2304 326 2301 326 2287 326 2273 326 2259 326 2246 326 2232 326 2218 326 2204 327 2202 327 2200 329 1929 329 1930 351 1930 370 2003 362 2108 369 2112 369 2113 369 2115 369 2116 369 2126 362 2177 367 2178 367 2253 360 2443 366 2514 367 2516 367 2676 366 2677 366 2678 366 2682 363 2689 359 2709 363 2724 366 2725 366 2727 366 2739 363 2753 359 2760 363 2767 366 2768 366 2769 366 2790 362 2809 359 3199 359 3201 345 3196 316 3148 323 3032 319 3031 319"/></Shape>
+	    <String CONTENT="cun omen, se el es ordenaz purame_n_t, zo es ses reteneme_n_t, el"
+                    HPOS="1929"
+                    VPOS="316"
+                    WIDTH="1272"
+                    HEIGHT="54"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_3bf6e950"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 387 3145 380" 
+                    HPOS="1930"
+                    VPOS="358"
+                    WIDTH="1215"
+                    HEIGHT="45">
+            <Shape><Polygon POINTS="1931 387 1931 403 3144 391 3145 380 3141 358 1930 360 1931 387"/></Shape>
+	    <String CONTENT="pot pr_e_nre la here / tat tant tost cum_ es morz aquel que fez"
+                    HPOS="1930"
+                    VPOS="358"
+                    WIDTH="1215"
+                    HEIGHT="45"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a072dd53"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 424 3161 417" 
+                    HPOS="1930"
+                    VPOS="391"
+                    WIDTH="1231"
+                    HEIGHT="44">
+            <Shape><Polygon POINTS="1931 424 1931 435 3159 429 3161 417 3158 396 2706 391 2705 391 2659 398 2017 395 2016 395 1930 402 1931 424"/></Shape>
+	    <String CONTENT="son hered, se aquel heres es e son poder e_d_ e son sen e_d_ el"
+                    HPOS="1930"
+                    VPOS="391"
+                    WIDTH="1231"
+                    HEIGHT="44"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_8bfb478e"
+                    TAGREFS="LT2260"
+                    BASELINE="1930 461 3156 456" 
+                    HPOS="1929"
+                    VPOS="425"
+                    WIDTH="1227"
+                    HEIGHT="51">
+            <Shape><Polygon POINTS="1930 461 1930 476 2841 476 2841 475 2852 475 2935 468 3154 473 3156 456 3154 434 3118 425 3117 425 2940 432 2857 425 2856 425 2855 425 2826 434 2680 427 2678 427 2677 427 2655 434 2625 428 2623 428 2470 435 2440 428 2439 428 2437 428 2315 435 2297 428 2295 428 2294 428 2292 428 2268 435 2168 429 2167 429 2166 429 2144 438 1998 438 1970 429 1969 429 1967 429 1929 438 1930 461"/></Shape>
+	    <String CONTENT="non era pupillz ni pupilla. mas se el es pupillz o pupilla,"
+                    HPOS="1929"
+                    VPOS="425"
+                    WIDTH="1227"
+                    HEIGHT="51"
+                    WC="0.984812104095847"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6c699858"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 497 3161 493" 
+                    HPOS="1933"
+                    VPOS="464"
+                    WIDTH="1228"
+                    HEIGHT="45">
+            <Shape><Polygon POINTS="1934 497 1934 509 3159 508 3161 493 3158 471 2751 464 2750 464 2749 464 2747 464 2735 471 2429 465 2428 465 1933 473 1934 497"/></Shape>
+	    <String CONTENT="o se el non a son sen, el deu penre la heretat que li taing"
+                    HPOS="1933"
+                    VPOS="464"
+                    WIDTH="1228"
+                    HEIGHT="45"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_78f002b1"
+                    TAGREFS="LT2260"
+                    BASELINE="1929 534 3201 529" 
+                    HPOS="1927"
+                    VPOS="502"
+                    WIDTH="1274"
+                    HEIGHT="50">
+            <Shape><Polygon POINTS="1929 534 1929 546 2563 551 2564 551 2625 544 2631 544 2638 544 2710 551 2711 551 2769 544 2780 551 2782 551 2783 551 2784 552 2881 552 2881 551 2882 551 2904 542 2907 542 2914 542 2981 549 2983 549 3052 542 3055 542 3057 542 3179 549 3180 549 3181 549 3201 541 3201 529 3198 502 2622 502 2620 502 2556 508 2534 509 2485 509 2291 504 2290 504 2179 511 1937 505 1936 505 1934 505 1933 505 1927 508 1929 534"/></Shape>
+	    <String CONTENT="d&#x27;alcun_ son parent o d&#x27;alcun son amic, o pe_r_ testame_n_t o sens"
+                    HPOS="1927"
+                    VPOS="502"
+                    WIDTH="1274"
+                    HEIGHT="50"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_cb148adc"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 571 3141 564" 
+                    HPOS="1930"
+                    VPOS="535"
+                    WIDTH="1211"
+                    HEIGHT="54">
+            <Shape><Polygon POINTS="1931 571 1931 582 2131 589 2133 589 2134 589 2153 582 2170 589 2171 589 2173 589 2174 589 2175 589 2184 582 2186 581 2241 581 2480 586 2481 586 2483 586 2484 586 2494 581 2496 580 2541 580 2728 585 2729 585 2775 580 2787 578 3140 578 3141 564 3139 542 3079 535 3078 535 1930 545 1931 571"/></Shape>
+	    <String CONTENT="testame_n_t, pe_r_ cossentime_n_t de sun tuador o de_ son curador"
+                    HPOS="1930"
+                    VPOS="535"
+                    WIDTH="1211"
+                    HEIGHT="54"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d0013c53"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 607 3180 603" 
+                    HPOS="1930"
+                    VPOS="574"
+                    WIDTH="1250"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="1931 607 1931 620 3179 618 3180 603 3176 582 3082 582 3079 582 3056 574 3055 574 3053 574 3052 574 3019 582 3017 582 3001 574 2999 574 2998 574 2955 582 2954 582 2953 582 2897 574 2896 574 2895 574 2870 582 2846 574 2845 574 2844 574 2767 584 2760 584 2751 584 2663 575 2662 575 2518 584 2487 575 2485 575 2484 575 2483 575 2481 575 2467 584 2111 577 2109 577 2046 585 1993 577 1992 577 1930 586 1931 607"/></Shape>
+	    <String CONTENT="en la cui bailia el es, o de_ son paire, se el l&#x27;a e_d_ el es e"
+                    HPOS="1930"
+                    VPOS="574"
+                    WIDTH="1250"
+                    HEIGHT="46"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9352ebf5"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 643 3236 639" 
+                    HPOS="1930"
+                    VPOS="614"
+                    WIDTH="1306"
+                    HEIGHT="44">
+            <Shape><Polygon POINTS="1931 643 1931 658 3217 658 3217 657 3218 657 3236 648 3236 639 3234 614 2062 614 2061 614 1930 621 1931 643"/></Shape>
+	    <String CONTENT="sun poder, o de sun seinor, se el es sers. e se aquist la pr_e_n-"
+                    HPOS="1930"
+                    VPOS="614"
+                    WIDTH="1306"
+                    HEIGHT="44"
+                    WC="0.98172450707509"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1a77a549"
+                    TAGREFS="LT2260"
+                    BASELINE="1930 680 3218 679" 
+                    HPOS="1929"
+                    VPOS="650"
+                    WIDTH="1289"
+                    HEIGHT="43">
+            <Shape><Polygon POINTS="1930 680 1930 691 3216 693 3218 679 3216 657 2031 650 2029 650 1929 657 1930 680"/></Shape>
+	    <String CONTENT="ran fors d&#x27;aqu_e_sta guisa que es dita de sobre, non ualran ren."
+                    HPOS="1929"
+                    VPOS="650"
+                    WIDTH="1289"
+                    HEIGHT="43"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_0294e1fd"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 720 3141 717" 
+                    HPOS="1930"
+                    VPOS="687"
+                    WIDTH="1211"
+                    HEIGHT="47">
+            <Shape><Polygon POINTS="1931 720 1931 731 3139 734 3141 717 3139 694 2557 687 2556 687 2496 694 2491 695 1930 695 1931 720"/></Shape>
+	    <String CONTENT="§3. atrestals radons es d&#x27;aquel que es instituiz heres soz"
+                    HPOS="1930"
+                    VPOS="687"
+                    WIDTH="1211"
+                    HEIGHT="47"
+                    WC="0.994099420720133"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_929d26cd"
+                    TAGREFS="LT2260"
+                    BASELINE="1930 755 2576 755" 
+                    HPOS="1930"
+                    VPOS="731"
+                    WIDTH="646"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="1930 755 1930 764 2575 770 2576 755 2576 731 1930 731 1930 755"/></Shape>
+	    <String CONTENT="condicion, zo es ab retenement."
+                    HPOS="1930"
+                    VPOS="731"
+                    WIDTH="646"
+                    HEIGHT="39"
+                    WC="0.978992414089941"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_0695b3dc"
+                    TAGREFS="LT2260"
+                    BASELINE="1929 828 3199 825" 
+                    HPOS="1927"
+                    VPOS="796"
+                    WIDTH="1272"
+                    HEIGHT="55">
+            <Shape><Polygon POINTS="1927 819 1929 828 1929 841 2443 841 2458 850 2459 850 2461 850 2462 851 2528 851 2528 850 2530 850 2531 850 2543 841 2623 848 2625 848 2685 840 2711 848 2713 848 2714 848 2881 847 2882 847 2896 840 2910 847 2911 847 2913 847 2999 840 3010 847 3012 847 3013 847 3015 847 3085 841 3151 848 3152 848 3199 837 3199 825 3196 804 2753 796 2751 796 2750 796 2729 803 2707 796 2706 796 2705 796 2703 796 2702 796 2691 804 2623 804 2608 796 2607 796 2605 796 2565 804 2560 804 2556 804 2534 797 2532 797 2531 797 2501 804 2495 804 2487 804 2443 797 2441 797 2440 797 2428 804 2425 804 2422 804 2404 797 2403 797 2401 797 2359 804 2352 804 2345 804 2308 797 2306 797 1930 803 1927 819"/></Shape>
+	    <String CONTENT="XIVIIII. ai_c_i_ di_t_z_, cora aqu_e_l qu_e_ es in_stituiz eres soz ca_la-"
+                    HPOS="1927"
+                    VPOS="796"
+                    WIDTH="1272"
+                    HEIGHT="55"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_acef2fc8"
+                    TAGREFS="LT2260"
+                    BASELINE="2138 866 2744 866" 
+                    HPOS="2138"
+                    VPOS="836"
+                    WIDTH="606"
+                    HEIGHT="52">
+            <Shape><Polygon POINTS="2138 866 2138 879 2148 885 2149 885 2151 885 2152 885 2208 877 2210 877 2257 887 2258 887 2372 880 2415 877 2421 880 2428 887 2429 887 2430 887 2432 887 2469 881 2496 877 2510 883 2524 887 2525 887 2527 888 2589 888 2589 887 2590 887 2600 884 2618 877 2743 885 2744 866 2744 845 2255 836 2254 836 2253 836 2226 845 2138 845 2138 866"/></Shape>
+	    <String CONTENT="com con_diciun pot es_s_er eres."
+                    HPOS="2138"
+                    VPOS="836"
+                    WIDTH="606"
+                    HEIGHT="52"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6dac050a"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 943 3185 939" 
+                    HPOS="1930"
+                    VPOS="907"
+                    WIDTH="1255"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="1931 953 3184 952 3185 939 3183 917 2975 909 2973 909 2899 916 2886 916 2882 916 2859 907 2857 907 2856 907 2783 914 2754 917 2576 917 2572 914 2565 909 2564 909 2563 909 2561 909 2560 909 2547 913 2536 917 2525 913 2510 909 2509 909 2352 909 2350 909 2349 909 2348 909 2343 913 2334 918 2159 912 2101 910 2100 910 2098 910 2093 912 2066 918 2032 912 2024 910 2022 910 2021 910 2016 912 1989 918 1978 912 1978 910 1977 910 1976 910 1974 910 1930 910 1931 943"/></Shape>
+	    <String CONTENT="§1. se alcuns om es instituiz heres en aquella condicion, zo"
+                    HPOS="1930"
+                    VPOS="907"
+                    WIDTH="1255"
+                    HEIGHT="46"
+                    WC="0.981907640894254"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_2019921a"
+                    TAGREFS="LT2260"
+                    BASELINE="1933 978 3218 978" 
+                    HPOS="1933"
+                    VPOS="950"
+                    WIDTH="1285"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="1933 989 3218 987 3218 978 3217 950 1933 950 1933 978"/></Shape>
+	    <String CONTENT="es en aqu_e_l reteneme_n_t que es casualis. non pot es_s_er eres en-"
+                    HPOS="1933"
+                    VPOS="950"
+                    WIDTH="1285"
+                    HEIGHT="39"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6006f891"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1015 3217 1015" 
+                    HPOS="1934"
+                    VPOS="989"
+                    WIDTH="1283"
+                    HEIGHT="40">
+            <Shape><Polygon POINTS="1934 1015 1934 1027 3214 1029 3217 1015 3216 993 1934 989 1934 1015"/></Shape>
+	    <String CONTENT="tro aquella con_dicions es complida: (aduncs) el pot esser heres."
+                    HPOS="1934"
+                    VPOS="989"
+                    WIDTH="1283"
+                    HEIGHT="40"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5bbd41d4"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1052 3199 1048" 
+                    HPOS="1933"
+                    VPOS="1020"
+                    WIDTH="1266"
+                    HEIGHT="51">
+            <Shape><Polygon POINTS="1934 1052 1934 1066 2246 1063 2250 1065 2258 1070 2259 1070 2261 1070 2262 1071 2342 1071 2342 1070 2343 1070 2345 1070 2353 1065 2357 1062 2371 1065 2397 1069 2399 1069 2444 1063 2465 1062 2467 1063 2474 1069 2476 1069 2477 1069 2579 1070 2580 1070 2582 1070 2583 1070 2594 1063 2597 1063 2651 1070 2652 1070 2654 1070 2673 1063 2676 1062 2681 1063 2716 1070 2717 1070 2718 1070 2736 1062 2738 1062 2753 1070 2754 1070 2755 1070 3031 1069 3071 1060 3074 1060 3077 1060 3133 1069 3134 1069 3136 1069 3137 1069 3150 1060 3151 1060 3198 1060 3199 1048 3196 1029 2977 1029 2976 1027 2966 1020 2965 1020 2964 1020 2962 1020 2961 1020 2942 1027 2939 1027 2937 1027 2910 1020 2908 1020 2907 1020 2906 1020 2892 1027 2891 1027 2870 1027 2753 1022 2751 1022 2750 1022 2749 1022 2742 1026 2736 1030 2583 1030 2578 1026 2565 1020 2564 1020 2563 1020 2561 1020 2546 1026 2541 1027 2514 1026 2440 1020 2439 1020 2437 1020 2436 1020 2429 1026 2423 1030 2354 1030 2346 1025 2342 1022 2341 1022 2339 1022 2338 1022 2290 1025 2221 1030 2210 1025 2203 1022 2202 1022 2025 1022 2024 1022 2022 1022 2021 1022 2018 1025 2009 1030 1991 1025 1982 1022 1981 1022 1980 1022 1933 1023 1934 1052"/></Shape>
+	    <String CONTENT="§2. atrestals radons es d&#x27;aquel que es instituiz heres soz a-"
+                    HPOS="1933"
+                    VPOS="1020"
+                    WIDTH="1266"
+                    HEIGHT="51"
+                    WC="0.97460325624122"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_aab7619d"
+                    TAGREFS="LT2260"
+                    BASELINE="1933 1087 3166 1089" 
+                    HPOS="1933"
+                    VPOS="1062"
+                    WIDTH="1233"
+                    HEIGHT="38">
+            <Shape><Polygon POINTS="1933 1087 1933 1100 3165 1099 3166 1089 3165 1066 1933 1062 1933 1087"/></Shape>
+	    <String CONTENT="aquella condicion que es potestatiua, zo es que es em poder"
+                    HPOS="1933"
+                    VPOS="1062"
+                    WIDTH="1233"
+                    HEIGHT="38"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d440de02"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1122 3185 1127" 
+                    HPOS="1934"
+                    VPOS="1093"
+                    WIDTH="1251"
+                    HEIGHT="47">
+            <Shape><Polygon POINTS="1934 1122 1934 1140 3184 1139 3185 1127 3184 1103 2789 1096 2787 1096 2786 1096 2773 1102 2768 1103 2758 1102 2725 1095 2724 1095 2673 1102 2665 1102 2651 1102 2565 1095 2564 1095 2563 1095 2545 1100 2541 1102 2535 1100 2505 1095 2503 1095 2502 1095 2501 1095 2492 1100 2490 1103 2394 1103 2389 1100 2371 1095 2370 1095 2368 1095 2367 1095 2354 1100 2352 1102 2346 1100 2319 1093 2317 1093 2316 1093 2315 1093 2294 1100 2292 1100 2270 1093 2269 1093 2268 1093 2266 1093 2244 1100 2243 1100 2239 1100 2181 1093 2179 1093 1934 1099 1934 1122"/></Shape>
+	    <String CONTENT="e_d_ en l&#x27;arbire dels heres de_ faire o de laissar, car el non"
+                    HPOS="1934"
+                    VPOS="1093"
+                    WIDTH="1251"
+                    HEIGHT="47"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_97eb87f7"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1161 3156 1164" 
+                    HPOS="1934"
+                    VPOS="1139"
+                    WIDTH="1222"
+                    HEIGHT="44">
+            <Shape><Polygon POINTS="1934 1161 1934 1179 2017 1172 2033 1180 2035 1180 2036 1180 2038 1182 2091 1182 2091 1180 2097 1180 2140 1172 2251 1180 2265 1180 2266 1180 2268 1180 2269 1180 2283 1172 2410 1172 2452 1180 2456 1180 2458 1180 2459 1180 2461 1180 2492 1172 2553 1180 2567 1182 2568 1182 2569 1182 2575 1180 2601 1173 2637 1180 2647 1182 2648 1182 2656 1180 2689 1173 2706 1180 2709 1182 2710 1182 2711 1183 2856 1183 2856 1182 2866 1180 2911 1173 3154 1180 3156 1164 3155 1142 1934 1139 1934 1161"/></Shape>
+	    <String CONTENT="pot es_s_er heres, se el non serua aco qu_e_ man_det lo defuncz,"
+                    HPOS="1934"
+                    VPOS="1139"
+                    WIDTH="1222"
+                    HEIGHT="44"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_f0ec7f44"
+                    TAGREFS="LT2260"
+                    BASELINE="1936 1195 3155 1198" 
+                    HPOS="1934"
+                    VPOS="1168"
+                    WIDTH="1221"
+                    HEIGHT="43">
+            <Shape><Polygon POINTS="1936 1195 1934 1208 3152 1211 3155 1198 3154 1178 3012 1169 3010 1169 2841 1176 2826 1176 2823 1176 2800 1169 2798 1169 2797 1169 2795 1169 2794 1169 2784 1176 2783 1178 2564 1178 2561 1176 2546 1168 2545 1168 2543 1168 2542 1168 2514 1175 2437 1168 2436 1168 2434 1168 2418 1175 2412 1175 2250 1168 2248 1168 1936 1173 1936 1195"/></Shape>
+	    <String CONTENT="se el o pot faire. mas_ / se el non o pot faire, non li tan"
+                    HPOS="1934"
+                    VPOS="1168"
+                    WIDTH="1221"
+                    HEIGHT="43"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d5cdefdd"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 1234 3185 1234" 
+                    HPOS="1931"
+                    VPOS="1213"
+                    WIDTH="1254"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="1931 1234 1931 1248 3184 1252 3185 1234 3185 1213 1931 1213 1931 1234"/></Shape>
+	    <String CONTENT="dan, car li heres e tuig aquil omen a cui lo defuncz laisset"
+                    HPOS="1931"
+                    VPOS="1213"
+                    WIDTH="1254"
+                    HEIGHT="39"
+                    WC="0.978215581178665"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_53115690"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 1273 3220 1273" 
+                    HPOS="1931"
+                    VPOS="1245"
+                    WIDTH="1289"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="1931 1273 1931 1284 3220 1282 3220 1273 3218 1245 1931 1248 1931 1273"/></Shape>
+	    <String CONTENT="alcuna ca_u_s_a deuunt seruar la uol&#x27;ntat del defunc, se ill po-"
+                    HPOS="1931"
+                    VPOS="1245"
+                    WIDTH="1289"
+                    HEIGHT="39"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_941bbabc"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 1310 3181 1310" 
+                    HPOS="1931"
+                    VPOS="1279"
+                    WIDTH="1250"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="1931 1310 1931 1324 3180 1325 3181 1310 3181 1286 3151 1279 3150 1279 3148 1279 3101 1286 3074 1279 3072 1279 3071 1279 3002 1286 2462 1279 2461 1279 2459 1279 2458 1279 2447 1288 2352 1288 2294 1279 2292 1279 2229 1286 2095 1279 2094 1279 2027 1286 2017 1279 2016 1279 2014 1279 1944 1279 1942 1279 1941 1279 1940 1279 1931 1285 1931 1310"/></Shape>
+	    <String CONTENT="dun_t. en altra guisa non de_uunt aue_r_ aco que lor es laissat,"
+                    HPOS="1931"
+                    VPOS="1279"
+                    WIDTH="1250"
+                    HEIGHT="46"
+                    WC="0.96921902615577"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_fb118298"
+                    TAGREFS="LT2260"
+                    BASELINE="1936 1346 3181 1343" 
+                    HPOS="1934"
+                    VPOS="1317"
+                    WIDTH="1247"
+                    HEIGHT="47">
+            <Shape><Polygon POINTS="1936 1346 1936 1355 1958 1364 1959 1364 1960 1364 1962 1364 1982 1355 1985 1355 1992 1355 2068 1364 2069 1364 2140 1355 2145 1355 2177 1355 2554 1361 2556 1361 2557 1361 2583 1354 2586 1354 2587 1354 2600 1362 2601 1362 2603 1362 2604 1362 2699 1354 2706 1354 2707 1354 2724 1362 2725 1362 2727 1364 2946 1364 2946 1362 2947 1362 2948 1362 2961 1354 2976 1361 2977 1361 2979 1362 3068 1362 3068 1361 3070 1361 3071 1361 3082 1354 3154 1361 3155 1361 3156 1361 3181 1352 3181 1343 3179 1322 1944 1317 1942 1317 1941 1317 1940 1317 1934 1321 1936 1346"/></Shape>
+	    <String CONTENT="se non lor es mandat faire tals causa qu_e_ non_ pot es_s_er fai-"
+                    HPOS="1934"
+                    VPOS="1317"
+                    WIDTH="1247"
+                    HEIGHT="47"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6424cb8f"
+                    TAGREFS="LT2260"
+                    BASELINE="1936 1380 3203 1383" 
+                    HPOS="1934"
+                    VPOS="1355"
+                    WIDTH="1269"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="1936 1380 1934 1392 3201 1394 3203 1383 3202 1357 1936 1355 1936 1380"/></Shape>
+	    <String CONTENT="ta o que es encontra leis, aduncs de_uunt ill aue_r_ aco que lor"
+                    HPOS="1934"
+                    VPOS="1355"
+                    WIDTH="1269"
+                    HEIGHT="39"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_f49c5667"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1420 3165 1420" 
+                    HPOS="1934"
+                    VPOS="1391"
+                    WIDTH="1231"
+                    HEIGHT="41">
+            <Shape><Polygon POINTS="1934 1420 1934 1432 3165 1432 3165 1420 3165 1399 3111 1391 3110 1391 3108 1391 3081 1398 2998 1391 2997 1391 2930 1398 2929 1398 2888 1391 2886 1391 2885 1391 2859 1398 2857 1398 2852 1398 2695 1391 2623 1391 2622 1391 2620 1391 2619 1391 2609 1398 2592 1391 2590 1391 2589 1391 2505 1398 2498 1398 2496 1398 2479 1391 2477 1391 2476 1391 2474 1391 2450 1398 2447 1399 2155 1399 2152 1398 2144 1391 2142 1391 2141 1391 2140 1391 1934 1397 1934 1420"/></Shape>
+	    <String CONTENT="es laissat, ancara non o faszant ill aco que lo defuncz lor"
+                    HPOS="1934"
+                    VPOS="1391"
+                    WIDTH="1231"
+                    HEIGHT="41"
+                    WC="0.987126868660167"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a7858dfe"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1453 3181 1456" 
+                    HPOS="1934"
+                    VPOS="1428"
+                    WIDTH="1247"
+                    HEIGHT="42">
+            <Shape><Polygon POINTS="1934 1453 1934 1470 3180 1470 3181 1456 3180 1434 1934 1428 1934 1453"/></Shape>
+	    <String CONTENT="mandet. §3. mas aqu_e_l om que es instituiz heres sotz aquella"
+                    HPOS="1934"
+                    VPOS="1428"
+                    WIDTH="1247"
+                    HEIGHT="42"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_2d6b5b0a"
+                    TAGREFS="LT2260"
+                    BASELINE="1936 1490 3179 1493" 
+                    HPOS="1934"
+                    VPOS="1470"
+                    WIDTH="1245"
+                    HEIGHT="38">
+            <Shape><Polygon POINTS="1936 1490 1934 1503 3176 1508 3179 1493 3177 1472 1936 1470 1936 1490"/></Shape>
+	    <String CONTENT="condicion que es mixta_, zo es que non es tots en son arbire,"
+                    HPOS="1934"
+                    VPOS="1470"
+                    WIDTH="1245"
+                    HEIGHT="38"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_55322d1c"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1526 3168 1530" 
+                    HPOS="1933"
+                    VPOS="1497"
+                    WIDTH="1235"
+                    HEIGHT="50">
+            <Shape><Polygon POINTS="1934 1526 1933 1536 2013 1544 2014 1544 2345 1538 2776 1547 2778 1547 3166 1540 3168 1530 3166 1507 1934 1497 1934 1526"/></Shape>
+	    <String CONTENT="bem pot es_s_er heres tant tost cum lo defuncz es morz, se el"
+                    HPOS="1933"
+                    VPOS="1497"
+                    WIDTH="1235"
+                    HEIGHT="50"
+                    WC="0.987037922515244"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a6e84024"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1563 3220 1567" 
+                    HPOS="1933"
+                    VPOS="1541"
+                    WIDTH="1287"
+                    HEIGHT="40">
+            <Shape><Polygon POINTS="3216 1541 1934 1541 1934 1563 1933 1576 3217 1581 3220 1567 3218 1561 3216 1541"/></Shape>
+	    <String CONTENT="uol atendre aco que li mandet lo defuncz, ancara non o atendra"
+                    HPOS="1933"
+                    VPOS="1541"
+                    WIDTH="1287"
+                    HEIGHT="40"
+                    WC="0.986477468282946"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_ef59f737"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1602 3184 1605" 
+                    HPOS="1933"
+                    VPOS="1580"
+                    WIDTH="1251"
+                    HEIGHT="41">
+            <Shape><Polygon POINTS="1934 1602 1933 1616 3181 1621 3184 1605 3183 1581 1934 1580 1934 1602"/></Shape>
+	    <String CONTENT="el ni non uenga la con_dicions a fin, sol que non remaigna en"
+                    HPOS="1933"
+                    VPOS="1580"
+                    WIDTH="1251"
+                    HEIGHT="41"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a7652e1b"
+                    TAGREFS="LT2260"
+                    BASELINE="1933 1642 2027 1642" 
+                    HPOS="1933"
+                    VPOS="1607"
+                    WIDTH="94"
+                    HEIGHT="47">
+            <Shape><Polygon POINTS="1933 1642 1933 1654 2027 1654 2027 1642 2027 1620 2007 1620 2006 1617 1996 1609 1996 1607 1995 1607 1993 1607 1992 1607 1933 1612 1933 1642"/></Shape>
+	    <String CONTENT="lui."
+                    HPOS="1933"
+                    VPOS="1607"
+                    WIDTH="94"
+                    HEIGHT="47"
+                    WC="0.967255622148514"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d3213de8"
+                    TAGREFS="LT2260"
+                    BASELINE="1931 1716 3162 1712" 
+                    HPOS="1930"
+                    VPOS="1687"
+                    WIDTH="1232"
+                    HEIGHT="50">
+            <Shape><Polygon POINTS="1931 1716 1931 1731 2197 1737 2199 1737 2513 1730 2569 1729 2572 1729 2586 1736 2587 1736 2589 1736 2633 1729 2638 1729 2647 1729 2731 1736 2732 1736 2787 1729 2798 1727 2820 1729 2924 1734 2925 1734 2926 1734 2940 1727 2942 1727 2953 1727 3050 1734 3052 1734 3053 1734 3078 1727 3079 1727 3117 1734 3118 1734 3161 1726 3162 1712 3158 1687 1930 1689 1931 1716"/></Shape>
+	    <String CONTENT="L. aici ditz, cals dreiz n&#x27;es, si alcu_s_ om es in_stituiz eres"
+                    HPOS="1930"
+                    VPOS="1687"
+                    WIDTH="1232"
+                    HEIGHT="50"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_83e9fd33"
+                    TAGREFS="LT2260"
+                    BASELINE="1995 1751 2851 1753" 
+                    HPOS="1993"
+                    VPOS="1722"
+                    WIDTH="858"
+                    HEIGHT="52">
+            <Shape><Polygon POINTS="1995 1751 1993 1760 2058 1773 2060 1773 2153 1763 2171 1773 2173 1773 2174 1774 2237 1774 2237 1773 2239 1773 2240 1773 2255 1763 2350 1773 2352 1773 2353 1773 2375 1763 2422 1763 2451 1774 2452 1774 2454 1774 2560 1764 2641 1774 2642 1774 2713 1764 2849 1764 2851 1753 2851 1731 2826 1723 2824 1723 2823 1723 2725 1730 2722 1730 2721 1730 2619 1723 2618 1723 2616 1723 2594 1730 2593 1730 2578 1723 2576 1723 2575 1723 2507 1730 2498 1730 2465 1730 2239 1723 2237 1723 2102 1729 2082 1729 2080 1729 2072 1722 2071 1722 2069 1722 2068 1722 1995 1727 1995 1751"/></Shape>
+	    <String CONTENT="entr_o_ a ce_r_t temps o de_ cert tem_ps enant."
+                    HPOS="1993"
+                    VPOS="1722"
+                    WIDTH="858"
+                    HEIGHT="52"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1bc1ad5a"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1828 3223 1822" 
+                    HPOS="1933"
+                    VPOS="1798"
+                    WIDTH="1290"
+                    HEIGHT="49">
+            <Shape><Polygon POINTS="1934 1828 1934 1839 2131 1839 2133 1839 2152 1847 2153 1847 2155 1847 2219 1839 2253 1847 2254 1847 2255 1847 2324 1837 2331 1837 2334 1837 2356 1844 2357 1844 2538 1846 2539 1846 2541 1846 2542 1846 2556 1837 2658 1844 2659 1844 2696 1836 2700 1836 2705 1836 2764 1844 2765 1844 2767 1844 2768 1844 2779 1836 2780 1836 2815 1836 2816 1836 2856 1844 2857 1844 2859 1844 2889 1837 2980 1843 2981 1843 2983 1843 2999 1835 3001 1835 3221 1835 3223 1822 3220 1800 1933 1798 1934 1828"/></Shape>
+	    <String CONTENT="§1. heres pot es_s_er instituiz alcuns om, e purame_n_t e soz con-"
+                    HPOS="1933"
+                    VPOS="1798"
+                    WIDTH="1290"
+                    HEIGHT="49"
+                    WC="0.988729982665091"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c66e9666"
+                    TAGREFS="LT2260"
+                    BASELINE="1933 1865 3225 1861" 
+                    HPOS="1931"
+                    VPOS="1832"
+                    WIDTH="1294"
+                    HEIGHT="45">
+            <Shape><Polygon POINTS="1933 1865 1933 1877 3224 1877 3225 1861 3223 1839 2813 1832 2812 1832 2768 1839 2762 1840 1931 1840 1933 1865"/></Shape>
+	    <String CONTENT="dicion, si cum es dig de_ sobr_e_. mas non pot om instituir heres"
+                    HPOS="1931"
+                    VPOS="1832"
+                    WIDTH="1294"
+                    HEIGHT="45"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_7792b811"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1902 3206 1898" 
+                    HPOS="1933"
+                    VPOS="1871"
+                    WIDTH="1273"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="1934 1902 1934 1916 3203 1917 3206 1898 3203 1877 2789 1871 2787 1871 2747 1877 2744 1877 2727 1877 2379 1872 2378 1872 1933 1879 1934 1902"/></Shape>
+	    <String CONTENT="entro ad un cert termini o d&#x27;un cert te_r_mini enant, si cum es"
+                    HPOS="1933"
+                    VPOS="1871"
+                    WIDTH="1273"
+                    HEIGHT="46"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5a16790b"
+                    
+                    BASELINE="1943 1944 3207 1948" 
+                    HPOS="1939"
+                    VPOS="1905"
+                    WIDTH="1266"
+                    HEIGHT="50">
+            <Shape><Polygon POINTS="1941 1942 1939 1950 3200 1955 3205 1946 3203 1911 1941 1905 1941 1942"/></Shape>
+	    <String CONTENT="en aqu_e_st cas: non pot om enaissi diren ad alcun ome / pe_r_ zo"
+                    HPOS="1939"
+                    VPOS="1905"
+                    WIDTH="1266"
+                    HEIGHT="50"
+                    WC="0.972035198028271"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_0ba48039"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 1977 3183 1979" 
+                    HPOS="1933"
+                    VPOS="1953"
+                    WIDTH="1250"
+                    HEIGHT="43">
+            <Shape><Polygon POINTS="1934 1977 1933 1988 1941 1995 1942 1995 1944 1995 1945 1995 2000 1988 2213 1995 2214 1995 2364 1988 2414 1995 2415 1995 2417 1995 2441 1988 2451 1995 2452 1995 2454 1995 2455 1995 2569 1989 2580 1996 2582 1996 2583 1996 2585 1996 2648 1989 2682 1996 2684 1996 3181 1988 3183 1979 3181 1956 1934 1953 1934 1977"/></Shape>
+	    <String CONTENT="que uailla ren: &quot;sias mos heres des apr_e_s ma mort entro a .X."
+                    HPOS="1933"
+                    VPOS="1953"
+                    WIDTH="1250"
+                    HEIGHT="43"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_7f2bf0f7"
+                    TAGREFS="LT2260"
+                    BASELINE="1933 2014 3198 2017" 
+                    HPOS="1931"
+                    VPOS="1990"
+                    WIDTH="1267"
+                    HEIGHT="42">
+            <Shape><Polygon POINTS="1933 2014 1931 2029 3195 2032 3198 2017 3196 1993 1933 1990 1933 2014"/></Shape>
+	    <String CONTENT="anz&quot;, o: &quot;sias mos heres des apres ma mort de .X. anz en auant&quot;."
+                    HPOS="1931"
+                    VPOS="1990"
+                    WIDTH="1267"
+                    HEIGHT="42"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_52182761"
+                    TAGREFS="LT2260"
+                    BASELINE="1936 2054 3185 2050" 
+                    HPOS="1934"
+                    VPOS="2029"
+                    WIDTH="1251"
+                    HEIGHT="44">
+            <Shape><Polygon POINTS="1936 2054 1936 2073 3184 2063 3185 2050 3183 2029 1934 2029 1936 2054"/></Shape>
+	    <String CONTENT="e_d_ en aquestz dos cas atrestal es cum si aquel qui fai d&#x27;al-"
+                    HPOS="1934"
+                    VPOS="2029"
+                    WIDTH="1251"
+                    HEIGHT="44"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_3394718c"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 2091 3206 2091" 
+                    HPOS="1934"
+                    VPOS="2063"
+                    WIDTH="1272"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="1934 2091 1934 2101 2044 2109 2046 2109 2089 2102 2090 2102 2091 2102 2191 2109 2192 2109 2193 2109 2214 2102 2236 2109 2237 2109 2239 2109 2240 2109 2255 2102 2280 2109 2281 2109 2283 2109 3206 2102 3206 2091 3205 2063 1934 2068 1934 2091"/></Shape>
+	    <String CONTENT="cun son hered o fedes purame_n_t e ses null reteneme_n_t. §2. mas"
+                    HPOS="1934"
+                    VPOS="2063"
+                    WIDTH="1272"
+                    HEIGHT="46"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5a52329e"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 2127 3206 2127" 
+                    HPOS="1934"
+                    VPOS="2102"
+                    WIDTH="1272"
+                    HEIGHT="39">
+            <Shape><Polygon POINTS="1934 2127 1934 2138 3205 2141 3206 2127 3205 2102 1934 2103 1934 2127"/></Shape>
+	    <String CONTENT="se alcuns om uol faire d&#x27;altre sun hered purame_n_t, ben li pot"
+                    HPOS="1934"
+                    VPOS="2102"
+                    WIDTH="1272"
+                    HEIGHT="39"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_01729740"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 2165 3148 2165" 
+                    HPOS="1934"
+                    VPOS="2141"
+                    WIDTH="1214"
+                    HEIGHT="41">
+            <Shape><Polygon POINTS="1934 2165 1934 2182 3148 2176 3148 2165 3148 2141 1934 2141 1934 2165"/></Shape>
+	    <String CONTENT="poiss man_dar que el renda tota la heretat o una partida ad"
+                    HPOS="1934"
+                    VPOS="2141"
+                    WIDTH="1214"
+                    HEIGHT="41"></String>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_22462e7c"
+                    TAGREFS="LT2260"
+                    BASELINE="1934 2197 3183 2203" 
+                    HPOS="1933"
+                    VPOS="2174"
+                    WIDTH="1250"
+                    HEIGHT="46">
+            <Shape><Polygon POINTS="1934 2197 1933 2212 2870 2220 2871 2220 3181 2214 3183 2203 3181 2174 1934 2174 1934 2197"/></Shape>
+	    <String CONTENT="altre pos sa mort, zo es pos la mort del heres, o que el la"
+                    HPOS="1933"
+                    VPOS="2174"
+                    WIDTH="1250"
+                    HEIGHT="46"></String>
+          </TextLine>
+
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="556"
+                   VPOS="154"
+                   WIDTH="808"
+                   HEIGHT="59"
+                   ID="eSc_textblock_855ca868"
+                   TAGREFS="BT6664">
+          <Shape><Polygon POINTS="556 154 1325 159 1353 165 1364 197 1347 213 556 202 556 154"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="1431"
+                   VPOS="165"
+                   WIDTH="175"
+                   HEIGHT="109"
+                   ID="eSc_textblock_160661e1"
+                   TAGREFS="BT6664">
+          <Shape><Polygon POINTS="1481 165 1562 165 1606 236 1601 263 1448 274 1431 187 1481 165"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="2230"
+                   VPOS="170"
+                   WIDTH="543"
+                   HEIGHT="49"
+                   ID="eSc_textblock_6b64615f"
+                   TAGREFS="BT6664">
+          <Shape><Polygon POINTS="2250 170 2762 170 2773 208 2247 219 2230 181 2250 170"/></Shape>
+          
+        </TextBlock>
+        
+
+        
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

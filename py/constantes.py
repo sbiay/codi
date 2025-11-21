@@ -1,0 +1,1 @@
+teiDerrer = "/home/sbiay/chantiers/code/oc/recuperation-derrer/tei.xml"

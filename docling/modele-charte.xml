@@ -1,0 +1,37 @@
+<!--https://www.rose.uzh.ch/docling/charte.php?c=1&o=5&t=1149-->
+<gl>
+	<t type ="123"/>
+	<id>555550002</id>
+	<zitf>002</zitf>
+	<an>
+		<nom>002</nom>
+		<d>1234 (25 mars-31 décembre) ou 1235 (1er janvier- 24 mars)</d>
+		<d0></d0>
+		<type>charte: acensement de terres</type>
+		<r>L’abbé et le chapitre de Salival acensent à Wirrion et Houillon treize journaux de terre au finage de Juvelize contre un cens de treize deniers et deux hémines de grain; les conditions de l’acensement sont très contraignantes pour les paysans.</r>
+		<aut>non annoncé</aut>
+		<disp>abbaye de Salival</disp>
+		<s>disposant</s>
+		<b>disposant [la rédaction de la charte avantage surtout le chapitre]</b>
+		<act>Wirrion et Houillon, paysans de Juvelize</act>
+		<rd>scriptorium de l’abbaye de Salival [les paysans ne pouvaient pas disposer d’un scribe]</rd>
+		<f>Parchemin jadis scellé sur simple queue; 58x141</f>
+		<l>AD MM H 1244, fonds de l’abbaye de Salival</l>
+	</an>
+	<txt>
+		<pub>
+			<div n=1><maj>C</maj>onue chose soit a-toz</div>
+		</pub>
+		<exp>
+			<div n=2> q<abr>ue</abr> li abes <abr>et</abr> li chapitles de Salinvas /. at laissié a Wirion <zw/> <abr>et</abr> Huillon, les dous freres de Gev<abr>er</abr>lise, les anfanz Bertran Bacheler,</div>
+			<div n=3>/.XIII/. jor<zwt/>nas de t<abr>er</abr>re treisse /. en la fin de Gev<abr>er</abr>lise /. <abr>et</abr> a lor oirs /.</div>
+			<div n=4> p<abr>ar</abr>mi /.XIII/. d<abr>eniers</abr> de cens /. <abr>et</abr> <zw/> /.II/. himas de blef /. l’un d’avoine /. l’autre de froment /.</div>
+			<div n=5> <abr>et</abr> s’il ne paievent a jor <zw/> nomei a la feste sent Remi /. a Giv<abr>er</abr>lise, en la maison de Salinvas <ful>L’abbaye possède donc une maison à Juvelize.</ful> /. q<abr>u</abr>e l’on se tan <zwt/>roit a la terre /. <abr>et</abr> ce q<abr>ue</abr> sus averoit /.</div>
+			<par>
+				<div n=6> (...)
+			</par>
+		</exp>
+		<par><cor> <div n=10> <maj>C</maj>i at mis li abes <abr>et</abr> li covenz de Salinvas son sael /. en tesmoig<zwt/>nage de verité /.</div></par> </cor>
+		<dat> <div n=11> l’an q<abr>ue</abr> li miliaires corroit p<abr>ar </abr> /.M/. <abr>et</abr> CC/. <abr>et</abr> XXXIIII/. anz /.</div></par> </dat>
+	</txt>
+</gl>

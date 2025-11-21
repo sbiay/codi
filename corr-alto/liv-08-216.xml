@@ -1,0 +1,731 @@
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>liv-08-216.jpg</fileName>
+      
+    </sourceImageInformation>
+  </Description>
+  
+  <Tags>
+    <OtherTag ID="BT6872" LABEL="text" DESCRIPTION="block type text"/><OtherTag ID="BT4" LABEL="Illustration" DESCRIPTION="block type Illustration"/><OtherTag ID="BT3" LABEL="Commentary" DESCRIPTION="block type Commentary"/><OtherTag ID="BT2" LABEL="Main" DESCRIPTION="block type Main"/><OtherTag ID="BT1" LABEL="Title" DESCRIPTION="block type Title"/>
+    <OtherTag ID="LT2329" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  
+  <Layout>
+    <Page WIDTH="3507" HEIGHT="2480" PHYSICAL_IMG_NR="6" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="3507" HEIGHT="2480">
+        
+        <TextBlock HPOS="181" VPOS="314" WIDTH="1431" HEIGHT="2104" ID="eSc_textblock_b632d6cf" TAGREFS="BT6872">
+          <Shape><Polygon POINTS="427 314 1430 319 1457 341 1507 496 1502 615 1612 628 1612 665 1503 676 1490 694 1502 814 1485 880 1590 920 1590 957 1525 974 1496 1030 1496 1326 1519 1350 1601 1361 1612 1392 1595 1414 1536 1414 1502 1438 1518 1558 1468 1736 1468 1833 1441 1851 1468 2044 1452 2181 1424 2203 1003 2230 924 2243 968 2248 968 2258 875 2259 1441 2292 1457 2303 1452 2346 1304 2357 1281 2401 1226 2418 181 2401 187 336 198 319 427 314"/></Shape>
+          
+          
+          <TextLine ID="eSc_line_5c054e04" TAGREFS="LT2329" BASELINE="195 343 1428 348" HPOS="192" VPOS="314" WIDTH="1234" HEIGHT="49">
+            <Shape><Polygon POINTS="1412 318 1391 318 1370 318 1350 318 1329 318 1308 318 1288 318 1267 318 1246 318 1226 318 1205 318 1184 318 1164 318 1143 318 1122 318 1102 318 1083 316 1013 316 998 316 978 316 957 316 936 316 916 316 895 316 874 316 854 316 833 316 812 316 791 316 771 316 756 314 603 314 585 314 564 314 543 314 523 314 502 314 481 314 461 314 440 314 419 314 399 314 378 314 357 314 337 316 316 316 295 316 275 316 254 318 233 318 212 318 194 324 194 341 192 355 1422 363 1426 347 1424 318 1412 318"/></Shape>
+	    <String CONTENT="compr_a_ aquella peinora en sera seiner de mantenent, anqu_e_ra" HPOS="192" VPOS="314" WIDTH="1234" HEIGHT="49"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_78159bf5" TAGREFS="LT2329" BASELINE="195 383 1430 387" HPOS="192" VPOS="353" WIDTH="1236" HEIGHT="52">
+            <Shape><Polygon POINTS="194 382 192 392 1424 405 1428 386 1426 357 194 353 194 382"/></Shape>
+	    <String CONTENT="non en fos seiner aquel qui la li uendet, si·l credeire qui" HPOS="192" VPOS="353" WIDTH="1236" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_fab629fd" TAGREFS="LT2329" BASELINE="197 420 1448 420" HPOS="196" VPOS="388" WIDTH="1251" HEIGHT="50">
+            <Shape><Polygon POINTS="196 419 196 438 1447 438 1447 419 1447 394 196 388 196 419"/></Shape>
+	    <String CONTENT="la uendet fon pr_i_mers credeire, zo es si el fos tals credei-" HPOS="196" VPOS="388" WIDTH="1251" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c3969f1f" TAGREFS="LT2329" BASELINE="195 456 1467 462" HPOS="192" VPOS="427" WIDTH="1274" HEIGHT="52">
+            <Shape><Polygon POINTS="194 454 192 467 285 479 287 479 1464 477 1466 460 1464 434 194 427 194 454"/></Shape>
+	    <String CONTENT="re que ag meillor dreig en la penora qu_e_ altr_e_ credeire. §2." HPOS="192" VPOS="427" WIDTH="1274" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_00277a97" TAGREFS="LT2329" BASELINE="195 493 1490 500" HPOS="192" VPOS="465" WIDTH="1296" HEIGHT="45">
+            <Shape><Polygon POINTS="194 491 192 506 1484 510 1488 498 1486 471 194 465 194 491"/></Shape>
+	    <String CONTENT="si aquel credeire qui a mellor dreig en la peinora uen la pei-" HPOS="192" VPOS="465" WIDTH="1296" HEIGHT="45" WC="0.992642019064196"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_974240d1" TAGREFS="LT2329" BASELINE="194 531 1488 537" HPOS="190" VPOS="500" WIDTH="1296" HEIGHT="58">
+            <Shape><Polygon POINTS="192 529 190 543 1056 558 1058 558 1484 547 1486 535 1484 506 192 500 192 529"/></Shape>
+	    <String CONTENT="nora dreitame_n_t, e·l depteire o altr_e_ cr_e_deire qu_e_ ag la ca_u_-" HPOS="190" VPOS="500" WIDTH="1296" HEIGHT="58"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_8990108a" TAGREFS="LT2329" BASELINE="195 564 1473 573" HPOS="192" VPOS="535" WIDTH="1280" HEIGHT="56">
+            <Shape><Polygon POINTS="194 562 192 584 1468 591 1472 572 1470 545 194 535 194 562"/></Shape>
+	    <String CONTENT="s_a em peinora apr_e_s lo pr_i_mer demanda la peinora, aquel qui a" HPOS="192" VPOS="535" WIDTH="1280" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_13da6f84" TAGREFS="LT2329" BASELINE="194 603 1486 613" HPOS="190" VPOS="572" WIDTH="1294" HEIGHT="60">
+            <Shape><Polygon POINTS="192 601 190 615 200 624 202 624 204 624 206 624 430 615 432 615 446 626 448 626 450 626 452 626 649 617 696 617 1480 632 1484 611 1482 582 192 572 192 601"/></Shape>
+	    <String CONTENT="compr_a_da la peinora non es destreiz pe_r_ radon qu_e_ el la renda," HPOS="190" VPOS="572" WIDTH="1294" HEIGHT="60"/>
+          </TextLine>
+
+          
+          
+          
+          <TextLine ID="eSc_line_1f6239f2" TAGREFS="LT2329" BASELINE="194 639 1437 648" HPOS="190" VPOS="611" WIDTH="1245" HEIGHT="48">
+            <Shape><Polygon POINTS="192 638 190 651 1430 659 1435 646 1432 620 192 611 192 638"/></Shape>
+	    <String CONTENT="anqu_e_ra sia / el appareillaz aquel qui la deman_da de rendre" HPOS="190" VPOS="611" WIDTH="1245" HEIGHT="48"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_491b1393" TAGREFS="LT2329" BASELINE="194 676 1451 684" HPOS="190" VPOS="648" WIDTH="1259" HEIGHT="54">
+            <Shape><Polygon POINTS="192 675 190 688 1445 702 1449 682 1447 655 192 648 192 675"/></Shape>
+	    <String CONTENT="tot lo pr_e_z qu_e_ el i donet. §3. si sunt dos omes qu_i_ ant una" HPOS="190" VPOS="648" WIDTH="1259" HEIGHT="54"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_3af01e05" TAGREFS="LT2329" BASELINE="194 713 1452 720" HPOS="190" VPOS="686" WIDTH="1261" HEIGHT="45">
+            <Shape><Polygon POINTS="192 713 190 725 1447 731 1451 719 1449 692 192 686 192 713"/></Shape>
+	    <String CONTENT="causa cuminal, ben pot l'uns d'elz metre la sua part em pei-" HPOS="190" VPOS="686" WIDTH="1261" HEIGHT="45"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_e1aab60e" TAGREFS="LT2329" BASELINE="192 752 1452 759" HPOS="188" VPOS="721" WIDTH="1263" HEIGHT="49">
+            <Shape><Polygon POINTS="190 750 188 762 1447 770 1451 758 1449 729 190 721 190 750"/></Shape>
+	    <String CONTENT="nora, anqu_e_ra non_ o uoilla l'autr_e_ compainz. §4. lo cr_e_deire" HPOS="188" VPOS="721" WIDTH="1263" HEIGHT="49"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1b9f8cc0" TAGREFS="LT2329" BASELINE="194 790 1492 797" HPOS="190" VPOS="762" WIDTH="1300" HEIGHT="56">
+            <Shape><Polygon POINTS="192 789 190 803 1098 818 1100 818 1488 808 1490 795 1488 766 192 762 192 789"/></Shape>
+	    <String CONTENT="pot ben uendre la ca_u_s_a qu_e_ el a em peinora, ancara non o uol-" HPOS="190" VPOS="762" WIDTH="1300" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_64423195" TAGREFS="LT2329" BASELINE="192 825 1433 833" HPOS="188" VPOS="797" WIDTH="1244" HEIGHT="50">
+            <Shape><Polygon POINTS="190 824 188 834 1428 847 1432 832 1430 801 190 797 190 824"/></Shape>
+	    <String CONTENT="la lo depteire. §5. si eu ei em peinora una_ causa o doas" HPOS="188" VPOS="797" WIDTH="1244" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_ccaa4b35" TAGREFS="LT2329" BASELINE="194 863 1430 870" HPOS="190" VPOS="834" WIDTH="1238" HEIGHT="52">
+            <Shape><Polygon POINTS="192 861 190 878 1424 886 1428 868 1426 841 192 834 192 861"/></Shape>
+	    <String CONTENT="pe_r_ alcun depte, eu las poirei uendre totas, anqu_e_ra me sia" HPOS="190" VPOS="834" WIDTH="1238" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_22fcaf13" TAGREFS="LT2329" BASELINE="194 898 1474 907" HPOS="190" VPOS="870" WIDTH="1282" HEIGHT="51">
+            <Shape><Polygon POINTS="192 896 190 915 1468 921 1472 905 1470 878 192 870 192 896"/></Shape>
+	    <String CONTENT="paiada la maier parz de·l depte, si·l depteire o altr_e_ per el" HPOS="190" VPOS="870" WIDTH="1282" HEIGHT="51"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_7737ec0a" TAGREFS="LT2329" BASELINE="192 936 1583 943" HPOS="188" VPOS="907" WIDTH="1393" HEIGHT="54">
+            <Shape><Polygon POINTS="1575 915 1573 913 190 907 190 934 188 950 1577 961 1581 942 1579 915 1575 915"/></Shape>
+	    <String CONTENT="non es garniz de paiar a me tot lo depte pe_r_ qu_e_ eu ei la peinora." HPOS="188" VPOS="907" WIDTH="1393" HEIGHT="54"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9ad76367" TAGREFS="LT2329" BASELINE="195 976 496 974 1493 983" HPOS="192" VPOS="944" WIDTH="1300" HEIGHT="56">
+            <Shape><Polygon POINTS="194 975 192 987 1488 1000 1492 981 1490 952 194 944 194 975"/></Shape>
+	    <String CONTENT="§6. atrestals dreiz es de·ls heres de mon deptor qui me mes em" HPOS="192" VPOS="944" WIDTH="1300" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_57e84ef9" TAGREFS="LT2329" BASELINE="192 1011 1471 1019" HPOS="188" VPOS="981" WIDTH="1282" HEIGHT="50">
+            <Shape><Polygon POINTS="190 1010 188 1027 1466 1031 1470 1018 1468 989 190 981 190 1010"/></Shape>
+	    <String CONTENT="peinora una ca_u_s_a o doas, qu_a_r, anqu_e_ra me pag un de·ls heres" HPOS="188" VPOS="981" WIDTH="1282" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_96df03c0" TAGREFS="LT2329" BASELINE="191 1045 1426 1056" HPOS="188" VPOS="1012" WIDTH="1236" HEIGHT="62">
+            <Shape><Polygon POINTS="190 1043 188 1060 1420 1074 1424 1054 1422 1027 190 1012 190 1043"/></Shape>
+	    <String CONTENT="la soa part de·l depte, eu posc ben ue_n_dre tota la peinora," HPOS="188" VPOS="1012" WIDTH="1236" HEIGHT="62"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_94e38feb" TAGREFS="LT2329" BASELINE="192 1084 1411 1092" HPOS="188" VPOS="1054" WIDTH="1222" HEIGHT="53">
+            <Shape><Polygon POINTS="190 1082 188 1095 1406 1107 1410 1091 1408 1062 190 1054 190 1082"/></Shape>
+	    <String CONTENT="si li altr_e_ heres no me paiant las lor partidas o num_ son" HPOS="188" VPOS="1054" WIDTH="1222" HEIGHT="53"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_76ca416e" TAGREFS="LT2329" BASELINE="191 1122 1489 1128" HPOS="190" VPOS="1093" WIDTH="1298" HEIGHT="47">
+            <Shape><Polygon POINTS="190 1120 190 1140 1486 1138 1488 1126 1486 1099 190 1093 190 1120"/></Shape>
+	    <String CONTENT="garnig de paiar. §7. si·l depteire paia o el es garniz de pai-" HPOS="190" VPOS="1093" WIDTH="1298" HEIGHT="47"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_ad29ebea" TAGREFS="LT2329" BASELINE="191 1157 1406 1166" HPOS="188" VPOS="1128" WIDTH="1216" HEIGHT="56">
+            <Shape><Polygon POINTS="190 1155 188 1173 1399 1184 1404 1165 1401 1138 190 1128 190 1155"/></Shape>
+	    <String CONTENT="ar lo depte pe_r_ qu_e_ el a alcuna ca_u_s_a messa em_ peinora, lo" HPOS="188" VPOS="1128" WIDTH="1216" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_0b29c262" TAGREFS="LT2329" BASELINE="191 1193 1405 1202" HPOS="188" VPOS="1165" WIDTH="1216" HEIGHT="48">
+            <Shape><Polygon POINTS="190 1192 188 1206 1399 1213 1404 1200 1401 1173 190 1165 190 1192"/></Shape>
+	    <String CONTENT="cr_e_deire non la pot uendre, e si el la uen, no ual aqu_e_sta" HPOS="188" VPOS="1165" WIDTH="1216" HEIGHT="48"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5bdefd3a" TAGREFS="LT2329" BASELINE="190 1233 1474 1240" HPOS="186" VPOS="1202" WIDTH="1286" HEIGHT="58">
+            <Shape><Polygon POINTS="188 1231 186 1244 1468 1260 1472 1240 1470 1211 188 1202 188 1231"/></Shape>
+	    <String CONTENT="uen_dedos. §8. si·l depteire aliena la causa qu_e_ el a messa em" HPOS="186" VPOS="1202" WIDTH="1286" HEIGHT="58"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_8be35052" TAGREFS="LT2329" BASELINE="190 1271 1488 1277" HPOS="188" VPOS="1242" WIDTH="1298" HEIGHT="51">
+            <Shape><Polygon POINTS="188 1271 188 1293 1484 1287 1486 1275 1484 1248 188 1242 188 1271"/></Shape>
+	    <String CONTENT="peinora sens la uoluntat de·l cr_e_dedor, ual ben aqu_e_la aliena-" HPOS="188" VPOS="1242" WIDTH="1298" HEIGHT="51"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b36ee04a" TAGREFS="LT2329" BASELINE="191 1308 1486 1315" HPOS="188" VPOS="1279" WIDTH="1296" HEIGHT="49">
+            <Shape><Polygon POINTS="190 1306 188 1318 1480 1328 1484 1314 1482 1287 190 1279 190 1306"/></Shape>
+	    <String CONTENT="cios, e la ca_u_s_a esdeuen d'aqu_e_l a cui el la dona, si ella era" HPOS="188" VPOS="1279" WIDTH="1296" HEIGHT="49"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6175873c" TAGREFS="LT2329" BASELINE="190 1343 1444 1351" HPOS="186" VPOS="1314" WIDTH="1257" HEIGHT="52">
+            <Shape><Polygon POINTS="188 1341 186 1357 1439 1366 1443 1349 1441 1322 188 1314 188 1341"/></Shape>
+	    <String CONTENT="de·l deptor. mas anqu_e_ra lo dreiz qu_e_ lo cr_e_deire auia en la" HPOS="186" VPOS="1314" WIDTH="1257" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_e7129402" TAGREFS="LT2329" BASELINE="195 1383 1481 1391" HPOS="192" VPOS="1351" WIDTH="1288" HEIGHT="52">
+            <Shape><Polygon POINTS="194 1382 192 1403 1478 1403 1480 1390 1478 1361 194 1351 194 1382"/></Shape>
+	    <String CONTENT="peinora non_ se pe_r_t, anz poira / lo credeire demandar aquella" HPOS="192" VPOS="1351" WIDTH="1288" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5fca496d" TAGREFS="LT2329" BASELINE="190 1414 1452 1427" HPOS="186" VPOS="1386" WIDTH="1265" HEIGHT="62">
+            <Shape><Polygon POINTS="188 1413 186 1438 1238 1438 1447 1448 1451 1426 1449 1397 188 1386 188 1413"/></Shape>
+	    <String CONTENT="peinora ad aquel qui la ten, si el no uol paiar lo depte pe_r_" HPOS="186" VPOS="1386" WIDTH="1265" HEIGHT="62" WC="0.987768591411652"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1bf1e7ae" TAGREFS="LT2329" BASELINE="191 1453 1470 1464" HPOS="188" VPOS="1423" WIDTH="1280" HEIGHT="56">
+            <Shape><Polygon POINTS="190 1452 188 1465 1464 1479 1468 1463 1466 1434 190 1423 190 1452"/></Shape>
+	    <String CONTENT="que la causa es em peinora. §9. si·l credeire uol deman_dar la" HPOS="188" VPOS="1423" WIDTH="1280" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_65d80081" TAGREFS="LT2329" BASELINE="190 1492 1506 1504" HPOS="186" VPOS="1461" WIDTH="1319" HEIGHT="62">
+            <Shape><Polygon POINTS="188 1490 186 1506 1501 1523 1505 1502 1503 1473 188 1461 188 1490"/></Shape>
+	    <String CONTENT="peinora ad aquel qui la ten: si·l de_pteire o sons heres la ten," HPOS="186" VPOS="1461" WIDTH="1319" HEIGHT="62"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_30f78673" TAGREFS="LT2329" BASELINE="190 1529 1507 1540" HPOS="186" VPOS="1498" WIDTH="1319" HEIGHT="62">
+            <Shape><Polygon POINTS="188 1527 186 1543 1501 1560 1505 1539 1503 1510 188 1498 188 1527"/></Shape>
+	    <String CONTENT="lo cr_e_deire pot de_mandar lo depte, si·s uol, a·l de_ptor o a ssos" HPOS="186" VPOS="1498" WIDTH="1319" HEIGHT="62"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_4e93af4c" TAGREFS="LT2329" BASELINE="187 1563 1490 1577" HPOS="184" VPOS="1531" WIDTH="1304" HEIGHT="66">
+            <Shape><Polygon POINTS="186 1562 184 1578 1484 1597 1488 1576 1486 1545 186 1531 186 1562"/></Shape>
+	    <String CONTENT="heres qu_i_ ten la peinora, e si el uol de_mandar la peinora, pot" HPOS="184" VPOS="1531" WIDTH="1304" HEIGHT="66"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_ac8848a2" TAGREFS="LT2329" BASELINE="190 1602 1485 1613" HPOS="186" VPOS="1574" WIDTH="1298" HEIGHT="50">
+            <Shape><Polygon POINTS="188 1601 186 1614 1480 1624 1484 1612 1482 1585 188 1574 188 1601"/></Shape>
+	    <String CONTENT="o ben faire cal el se uol, si aqu_e_l non_ es appareillaz de pai-" HPOS="186" VPOS="1574" WIDTH="1298" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1241c377" TAGREFS="LT2329" BASELINE="188 1639 1471 1653" HPOS="184" VPOS="1612" WIDTH="1286" HEIGHT="59">
+            <Shape><Polygon POINTS="186 1638 184 1651 1466 1671 1470 1651 1468 1624 186 1612 186 1638"/></Shape>
+	    <String CONTENT="ar lo depte. mas si uns altr_e_ om estrainz ten la peinora, non" HPOS="184" VPOS="1612" WIDTH="1286" HEIGHT="59"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_64c1efba" TAGREFS="LT2329" BASELINE="190 1675 1468 1689" HPOS="186" VPOS="1640" WIDTH="1280" HEIGHT="65">
+            <Shape><Polygon POINTS="188 1674 186 1690 1461 1705 1466 1688 1464 1659 188 1640 188 1674"/></Shape>
+	    <String CONTENT="la li pot de_mandar lo cr_e_deire entro que el se sia tornaz a·l" HPOS="186" VPOS="1640" WIDTH="1280" HEIGHT="65"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1ba19235" TAGREFS="LT2329" BASELINE="186 1712 711 1719" HPOS="181" VPOS="1684" WIDTH="528" HEIGHT="54">
+            <Shape><Polygon POINTS="184 1709 184 1711 181 1723 223 1736 225 1736 227 1738 707 1738 709 1717 707 1690 198 1684 184 1709"/></Shape>
+	    <String CONTENT="deptor e_d_ a ssa fermanza." HPOS="181" VPOS="1684" WIDTH="528" HEIGHT="54"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_e11a5b23" TAGREFS="LT2329" BASELINE="186 1785 1462 1799" HPOS="181" VPOS="1756" WIDTH="1280" HEIGHT="60">
+            <Shape><Polygon POINTS="184 1783 181 1800 208 1810 210 1810 212 1810 363 1802 380 1812 382 1812 384 1812 386 1812 494 1804 574 1814 576 1816 1459 1816 1461 1798 1461 1769 184 1756 184 1783"/></Shape>
+	    <String CONTENT="XXIIII. qu_e_·l crede_ire pot metre em_ peinora ad altre la ca_u_-" HPOS="181" VPOS="1756" WIDTH="1280" HEIGHT="60"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b369241a" TAGREFS="LT2329" BASELINE="374 1825 855 1829" HPOS="370" VPOS="1795" WIDTH="484" HEIGHT="54">
+            <Shape><Polygon POINTS="372 1824 370 1849 851 1847 854 1829 851 1802 372 1795 372 1824"/></Shape>
+	    <String CONTENT="s_a qu_e_ el a em peinora." HPOS="370" VPOS="1795" WIDTH="484" HEIGHT="54" WC="0.961164472194818"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_dc987245" TAGREFS="LT2329" BASELINE="187 1897 1423 1910" HPOS="184" VPOS="1868" WIDTH="1238" HEIGHT="54">
+            <Shape><Polygon POINTS="186 1895 184 1907 1418 1922 1422 1909 1422 1882 186 1868 186 1895"/></Shape>
+	    <String CONTENT="si eu ei una causa em peinora, eu la posc metre em peinora" HPOS="184" VPOS="1868" WIDTH="1238" HEIGHT="54"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a9a560b2" TAGREFS="LT2329" BASELINE="184 1933 1405 1946" HPOS="179" VPOS="1905" WIDTH="1225" HEIGHT="58">
+            <Shape><Polygon POINTS="181 1932 179 1946 384 1961 386 1963 1401 1963 1404 1944 1404 1917 181 1905 181 1932"/></Shape>
+	    <String CONTENT="ad altr_e_ pe_r_ atrestan_t d'aue_r_ cum eu i ei de sobr__, ancara" HPOS="179" VPOS="1905" WIDTH="1225" HEIGHT="58"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_eecc6ea0" TAGREFS="LT2329" BASELINE="186 1974 1445 1986" HPOS="181" VPOS="1946" WIDTH="1262" HEIGHT="56">
+            <Shape><Polygon POINTS="184 1973 181 1986 1439 2002 1443 1984 1443 1955 184 1946 184 1973"/></Shape>
+	    <String CONTENT="non fos couinenz, cant eu pr_i_s la peinora de_ mon deptor. e si" HPOS="181" VPOS="1946" WIDTH="1262" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b44acc8d" TAGREFS="LT2329" BASELINE="184 2010 1423 2025" HPOS="179" VPOS="1981" WIDTH="1243" HEIGHT="65">
+            <Shape><Polygon POINTS="181 2008 179 2029 181 2031 184 2031 184 2033 186 2033 188 2033 190 2033 626 2029 705 2029 1418 2046 1422 2023 1422 1996 181 1981 181 2008"/></Shape>
+	    <String CONTENT="mos depteire paia a me o ad aquel a cui es mis la ca_u_s_a pe_r_" HPOS="179" VPOS="1981" WIDTH="1243" HEIGHT="65"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_8c3c33b3" TAGREFS="LT2329" BASELINE="186 2050 1460 2061" HPOS="181" VPOS="2021" WIDTH="1278" HEIGHT="53">
+            <Shape><Polygon POINTS="184 2048 181 2066 1455 2074 1459 2060 1459 2033 184 2021 184 2048"/></Shape>
+	    <String CONTENT="penora, aco pe_r_ qu_e_ eu l'ei la peinora, la peinora es desliu-" HPOS="181" VPOS="2021" WIDTH="1278" HEIGHT="53"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_6a85fa71" TAGREFS="LT2329" BASELINE="184 2087 957 2095" HPOS="179" VPOS="2058" WIDTH="776" HEIGHT="54">
+            <Shape><Polygon POINTS="181 2085 179 2097 221 2110 223 2110 225 2110 283 2101 951 2112 955 2093 955 2066 181 2058 181 2085"/></Shape>
+	    <String CONTENT="ra, e de_ me e d'aque_l a cui eu la mis." HPOS="179" VPOS="2058" WIDTH="776" HEIGHT="54"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_54261e11" TAGREFS="LT2329" BASELINE="183 2160 1441 2174" HPOS="179" VPOS="2132" WIDTH="1260" HEIGHT="64">
+            <Shape><Polygon POINTS="181 2159 179 2176 880 2192 882 2192 990 2184 994 2184 1025 2194 1027 2194 1029 2194 1197 2186 1263 2196 1265 2196 1437 2186 1439 2172 1437 2143 181 2132 181 2159"/></Shape>
+	    <String CONTENT="XXV. cora lo cred_eire qu_i_ a una ca_u_s_a em penora la pot uen-" HPOS="179" VPOS="2132" WIDTH="1260" HEIGHT="64"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d236cb99" TAGREFS="LT2329" BASELINE="308 2201 396 2200" HPOS="303" VPOS="2172" WIDTH="91" HEIGHT="49">
+            <Shape><Polygon POINTS="306 2201 306 2215 392 2221 394 2198 388 2172 303 2172 306 2201"/></Shape>
+	    <String CONTENT="dre." HPOS="303" VPOS="2172" WIDTH="91" HEIGHT="49" WC="0.881008997559547"/>
+          </TextLine>
+
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="1949" VPOS="312" WIDTH="1403" HEIGHT="2083" ID="eSc_textblock_cc98791b" TAGREFS="BT6872">
+          <Shape><Polygon POINTS="3099 312 3253 325 3275 400 3341 424 3336 467 3264 484 3214 764 3269 837 3225 1091 3231 1211 3347 1240 3336 1277 3254 1282 3231 1333 3236 1960 3336 1972 3352 2015 3269 2039 3253 2120 3214 2181 2773 2236 2813 2265 2972 2265 3056 2298 3225 2309 3236 2351 2962 2362 2878 2390 2536 2395 2153 2395 1960 2368 1949 319 3099 312"/></Shape>
+          
+          
+          <TextLine ID="eSc_line_ad75e8c3" TAGREFS="LT2329" BASELINE="1951 352 3136 337" HPOS="1947" VPOS="312" WIDTH="1187" HEIGHT="53">
+            <Shape><Polygon POINTS="3126 314 3105 312 3085 312 3064 312 3043 312 3023 312 3002 312 2981 312 2961 312 2940 312 2930 312 2801 312 2795 314 2774 314 2754 314 2733 314 1947 320 1949 351 1949 365 3132 355 3134 336 3128 314 3126 314"/></Shape>
+	    <String CONTENT="§1. si eu (ei) em peinora una ca_u_s_a, e·l deptes no me sera" HPOS="1947" VPOS="312" WIDTH="1187" HEIGHT="53"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_90a9a5d6" TAGREFS="LT2329" BASELINE="1951 389 3241 376" HPOS="1947" VPOS="347" WIDTH="1293" HEIGHT="60">
+            <Shape><Polygon POINTS="1949 388 1949 407 2686 405 2688 405 2717 396 2723 394 2739 394 2822 403 2824 403 2932 392 2938 392 2942 392 3041 400 3043 400 3045 400 3081 390 3083 390 3176 398 3178 398 3240 386 3240 374 3234 347 1947 361 1949 388"/></Shape>
+	    <String CONTENT="paiaz ad aqu_e_l dia qu_e_ fo encouene_n_t, eu poirei ue_n_dre la pei-" HPOS="1947" VPOS="347" WIDTH="1293" HEIGHT="60"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_858ff8ec" TAGREFS="LT2329" BASELINE="1951 425 3214 414" HPOS="1947" VPOS="388" WIDTH="1266" HEIGHT="52">
+            <Shape><Polygon POINTS="1949 423 1949 440 3211 434 3213 413 3207 388 1947 396 1949 423"/></Shape>
+	    <String CONTENT="nora, si fon dig entre me e·l deptor, cant eu pr_i_s la peinora," HPOS="1947" VPOS="388" WIDTH="1266" HEIGHT="52"/>
+          </TextLine>
+
+          
+          <TextLine ID="eSc_line_f3569f1f" BASELINE="1966 470 3219 456" HPOS="1962" VPOS="423" WIDTH="1255" HEIGHT="58">
+            <Shape><Polygon POINTS="1964 469 1964 481 3215 462 3217 454 3211 423 1962 431 1964 469"/></Shape>
+      <String CONTENT="qu_e_ eu la pogues uendre, si mos_ aue_r_s_ / no me fon paiaz ad a-" HPOS="1962" VPOS="423" WIDTH="1255" HEIGHT="58"/>
+          </TextLine>
+          
+          <TextLine ID="eSc_line_c73bca42" TAGREFS="LT2329" BASELINE="1953 498 3221 487" HPOS="1949" VPOS="454" WIDTH="1270" HEIGHT="56">
+            <Shape><Polygon POINTS="3211 456 3190 456 3169 456 3149 456 3128 456 3107 456 3087 456 3066 456 3054 456 3043 456 3025 458 3004 458 2983 458 2963 458 2942 458 2921 458 2901 458 2896 458 2853 458 2839 460 2818 460 2797 460 2777 460 2756 460 2737 460 2686 460 2673 462 2652 462 2632 462 2611 462 2590 462 2580 462 2495 462 2487 465 2466 465 2446 465 2425 465 2421 465 2305 465 2301 467 2280 467 2264 467 2140 467 2136 469 2115 469 2105 469 1949 469 1952 496 1952 510 3217 508 3219 485 3213 454 3211 456"/></Shape>
+	    <String CONTENT="qu_e_l dia que fo encouinent. mas si aco non_ fo dig antre me e_d_" HPOS="1949" VPOS="454" WIDTH="1270" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          
+
+          
+          
+          <TextLine ID="eSc_line_ffc39a75" TAGREFS="LT2329" BASELINE="1952 534 3242 523" HPOS="1947" VPOS="496" WIDTH="1293" HEIGHT="51">
+            <Shape><Polygon POINTS="1949 533 1949 547 3238 543 3240 522 3234 496 1947 504 1949 533"/></Shape>
+	    <String CONTENT="el, que eu pogu_e_s uendre la peinora, non la poirei uendre entro" HPOS="1947" VPOS="496" WIDTH="1293" HEIGHT="51"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a1bd4c6b" TAGREFS="LT2329" BASELINE="1953 573 3205 560" HPOS="1949" VPOS="531" WIDTH="1254" HEIGHT="55">
+            <Shape><Polygon POINTS="1952 572 1952 586 3200 578 3203 558 3196 531 1949 543 1952 572"/></Shape>
+	    <String CONTENT="qu_e_ sia passaz lo dias qu_e_ eu deg es_s_er paiaz, e poiss du an" HPOS="1949" VPOS="531" WIDTH="1254" HEIGHT="55"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5f340e38" TAGREFS="LT2329" BASELINE="1952 610 3241 596" HPOS="1947" VPOS="566" WIDTH="1293" HEIGHT="56">
+            <Shape><Polygon POINTS="1949 609 1949 622 3238 609 3240 595 3234 566 1947 578 1949 609"/></Shape>
+	    <String CONTENT="apr_e_s, e_d_ apr_e_s los dos anz eu dei a mon deptor dire en ueden-" HPOS="1947" VPOS="566" WIDTH="1293" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_3e81826e" TAGREFS="LT2329" BASELINE="1953 646 3225 635" HPOS="1949" VPOS="609" WIDTH="1274" HEIGHT="48">
+            <Shape><Polygon POINTS="1952 644 1952 657 3223 655 3223 634 3217 609 1949 617 1952 644"/></Shape>
+	    <String CONTENT="za de bos omes qu_e_ el me pag e qu_e_ el redema sa peinora, o eu" HPOS="1949" VPOS="609" WIDTH="1274" HEIGHT="48"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c91dcff8" TAGREFS="LT2329" BASELINE="1951 683 3221 670" HPOS="1947" VPOS="640" WIDTH="1272" HEIGHT="54">
+            <Shape><Polygon POINTS="1949 682 1949 694 3219 682 3219 669 3213 640 1947 653 1949 682"/></Shape>
+	    <String CONTENT="la uendrei. e si el non la redem adunc, eu la poirei ben uen-" HPOS="1947" VPOS="640" WIDTH="1272" HEIGHT="54" WC="0.985272913682656"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1b4ce352" TAGREFS="LT2329" BASELINE="1949 719 3145 710" HPOS="1945" VPOS="682" WIDTH="1198" HEIGHT="51">
+            <Shape><Polygon POINTS="1945 700 1947 717 1947 733 3140 731 3143 708 3136 682 1956 688 1945 700"/></Shape>
+	    <String CONTENT="dre. §2. si·l cr_e_deire qu_e_ uol uendre una soa peinora non_" HPOS="1945" VPOS="682" WIDTH="1198" HEIGHT="51"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c22e63d8" TAGREFS="LT2329" BASELINE="1951 755 3161 745" HPOS="1947" VPOS="713" WIDTH="1212" HEIGHT="59">
+            <Shape><Polygon POINTS="1949 754 1949 766 2566 772 2568 772 2570 772 2572 772 2572 770 2576 768 2582 760 2793 760 2888 768 2913 770 2915 770 2934 768 3029 758 3155 768 3159 744 3153 713 1947 723 1949 754"/></Shape>
+	    <String CONTENT="troba negun ome qui la compr_e_, el la pot retene_r_ a se pe_r_" HPOS="1947" VPOS="713" WIDTH="1212" HEIGHT="59"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_06059bcf" TAGREFS="LT2329" BASELINE="1948 793 3202 782" HPOS="1945" VPOS="754" WIDTH="1255" HEIGHT="52">
+            <Shape><Polygon POINTS="1947 791 1947 806 3198 799 3200 781 3194 754 1945 762 1947 791"/></Shape>
+	    <String CONTENT="auctoritat de l'Empe_r_ador, zo es si el diz a l'Empe_r_ador que" HPOS="1945" VPOS="754" WIDTH="1255" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_4a9a2e1a" TAGREFS="LT2329" BASELINE="1951 829 3187 821" HPOS="1947" VPOS="791" WIDTH="1239" HEIGHT="50">
+            <Shape><Polygon POINTS="1949 828 1949 841 3184 837 3186 820 3180 791 1947 797 1949 828"/></Shape>
+	    <String CONTENT="el li cossenta ad aue_r_ aqu_e_la peinora, qu_e_ el non troba qui" HPOS="1947" VPOS="791" WIDTH="1239" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b6702fa1" TAGREFS="LT2329" BASELINE="1951 865 3263 855" HPOS="1947" VPOS="824" WIDTH="1315" HEIGHT="56">
+            <Shape><Polygon POINTS="3252 824 1947 832 1949 863 1949 878 2998 880 3000 880 3260 868 3262 853 3260 847 3252 824"/></Shape>
+	    <String CONTENT="la compr_e_, si l'Empe_r_aire li o cossent; en altr_a_ guisa non poi-" HPOS="1947" VPOS="824" WIDTH="1315" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_3beb5386" TAGREFS="LT2329" BASELINE="1949 902 3230 894" HPOS="1945" VPOS="865" WIDTH="1284" HEIGHT="52">
+            <Shape><Polygon POINTS="1947 901 1947 917 3227 907 3229 892 3223 865 1945 872 1947 901"/></Shape>
+	    <String CONTENT="ra aue_r_ la penora sens la uoluntat de·l deptor. e_d_ anqu_e_ra li" HPOS="1945" VPOS="865" WIDTH="1284" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_da973c0d" TAGREFS="LT2329" BASELINE="1951 942 3243 930" HPOS="1947" VPOS="896" WIDTH="1295" HEIGHT="58">
+            <Shape><Polygon POINTS="1949 940 1949 954 3240 946 3242 930 3236 896 1947 909 1949 940"/></Shape>
+	    <String CONTENT="o cossentis l'Empe_r_aire, ben poira lo depteire recobrar la sua" HPOS="1947" VPOS="896" WIDTH="1295" HEIGHT="58"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_58ada14f" TAGREFS="LT2329" BASELINE="1952 976 3221 967" HPOS="1947" VPOS="938" WIDTH="1272" HEIGHT="51">
+            <Shape><Polygon POINTS="1949 975 1949 989 3217 979 3219 965 3213 938 1947 948 1949 975"/></Shape>
+	    <String CONTENT="causa infra .II. anz, si el uol paiar a·l cr_e_dedor tot lo dep-" HPOS="1947" VPOS="938" WIDTH="1272" HEIGHT="51"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_0cf66420" TAGREFS="LT2329" BASELINE="1952 1014 3223 1005" HPOS="1947" VPOS="977" WIDTH="1274" HEIGHT="48">
+            <Shape><Polygon POINTS="1949 1012 1949 1023 3219 1025 3221 1004 3215 977 1947 983 1949 1012"/></Shape>
+	    <String CONTENT="te ab lo gadaing, e_d_ el li uol eme_n_dar tot lo dan que el a pe_r_" HPOS="1947" VPOS="977" WIDTH="1274" HEIGHT="48"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9da054e3" TAGREFS="LT2329" BASELINE="1951 1048 3140 1041" HPOS="1947" VPOS="1012" WIDTH="1191" HEIGHT="52">
+            <Shape><Polygon POINTS="1949 1047 1949 1064 3136 1064 3138 1039 3132 1012 1947 1018 1949 1047"/></Shape>
+	    <String CONTENT="aco qu_e_ el non lo paiet a·l dia qu_e_ fo couenguz antr'elz." HPOS="1947" VPOS="1012" WIDTH="1191" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5443a133" TAGREFS="LT2329" BASELINE="1949 1124 2838 1114 3207 1118" HPOS="1945" VPOS="1080" WIDTH="1260" HEIGHT="60">
+            <Shape><Polygon POINTS="1947 1122 1947 1134 2632 1140 2634 1140 2708 1136 2845 1128 2923 1136 2946 1138 2948 1138 2950 1138 2954 1136 2971 1128 3031 1136 3047 1138 3050 1138 3068 1136 3155 1126 3198 1136 3205 1116 3203 1080 2268 1080 2266 1080 2202 1091 2198 1091 2189 1091 2042 1082 2040 1082 1945 1093 1947 1122"/></Shape>
+	    <String CONTENT="XXVI. cals dreiz es, si·l crede_ire ued la ca_u_s_a qu_e_ el a em_" HPOS="1945" VPOS="1080" WIDTH="1260" HEIGHT="60"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_103bead9" TAGREFS="LT2329" BASELINE="2100 1158 2849 1153" HPOS="2096" VPOS="1124" WIDTH="751" HEIGHT="58">
+            <Shape><Polygon POINTS="2098 1157 2098 1182 2346 1169 2843 1169 2847 1151 2841 1124 2096 1128 2098 1157"/></Shape>
+	    <String CONTENT="penora, o mais o meinz de_ sun_ de_pte." HPOS="2096" VPOS="1124" WIDTH="751" HEIGHT="58"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_fbb5c2ae" TAGREFS="LT2329" BASELINE="1956 1230 3190 1219" HPOS="1952" VPOS="1186" WIDTH="1236" HEIGHT="58">
+            <Shape><Polygon POINTS="1954 1229 1954 1244 2971 1244 2971 1242 2990 1242 3103 1231 3184 1240 3188 1217 3182 1186 1952 1196 1954 1229"/></Shape>
+	    <String CONTENT="§1. lo cr_e_deire de_u uendre la causa que el a em peinora pe_r_" HPOS="1952" VPOS="1186" WIDTH="1236" HEIGHT="58"/>
+          </TextLine>
+
+          <TextLine ID="">
+            <Shape><Polygon POINTS=""/></Shape>
+      <String CONTENT="bona fei. e si el la uend meinz qu_e_ non_ es sos / deptes, pot"/>
+          </TextLine>
+          
+          <TextLine ID="eSc_line_ef823e24" TAGREFS="LT2329" BASELINE="1955 1304 3228 1292" HPOS="1952" VPOS="1264" WIDTH="1275" HEIGHT="52">
+            <Shape><Polygon POINTS="1954 1302 1954 1316 3227 1316 3227 1291 3221 1264 1952 1273 1954 1302"/></Shape>
+	    <String CONTENT="anqu_e_ra dire a·l deptor que el li pag aco qu_e_ li faill de_ son" HPOS="1952" VPOS="1264" WIDTH="1275" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9849f504" TAGREFS="LT2329" BASELINE="1956 1343 3206 1332" HPOS="1952" VPOS="1302" WIDTH="1253" HEIGHT="55">
+            <Shape><Polygon POINTS="1954 1341 1954 1357 3203 1347 3205 1330 3198 1302 1952 1310 1954 1341"/></Shape>
+	    <String CONTENT="de_pte, car lo depteire non es anqu_e_ra desliures, anqu_e_ra sia" HPOS="1952" VPOS="1302" WIDTH="1253" HEIGHT="55"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_fe02ce22" TAGREFS="LT2329" BASELINE="1956 1379 3188 1370" HPOS="1952" VPOS="1341" WIDTH="1234" HEIGHT="51">
+            <Shape><Polygon POINTS="1954 1378 1954 1392 3184 1384 3186 1368 3180 1341 1952 1349 1954 1378"/></Shape>
+	    <String CONTENT="uenduda la peinora. §2. si·l cr_e_deire uen la ca_u_s_a que el a" HPOS="1952" VPOS="1341" WIDTH="1234" HEIGHT="51"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_db02bc51" TAGREFS="LT2329" BASELINE="1956 1417 3207 1408" HPOS="1952" VPOS="1380" WIDTH="1253" HEIGHT="52">
+            <Shape><Polygon POINTS="1954 1415 1954 1432 3203 1426 3205 1407 3198 1380 1952 1386 1954 1415"/></Shape>
+	    <String CONTENT="em peinora plus qu_e_ non_ es mais de son depte, el o deu redre" HPOS="1952" VPOS="1380" WIDTH="1253" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_30b4bc68" TAGREFS="LT2329" BASELINE="1958 1454 3151 1448" HPOS="1954" VPOS="1419" WIDTH="1195" HEIGHT="50">
+            <Shape><Polygon POINTS="1956 1452 1956 1469 3147 1465 3149 1446 3143 1419 1954 1423 1956 1452"/></Shape>
+	    <String CONTENT="a·l deutor lo mais. e si el despen aco qu_e_ es mais de son" HPOS="1954" VPOS="1419" WIDTH="1195" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d452b616" TAGREFS="LT2329" BASELINE="1956 1492 3227 1483" HPOS="1952" VPOS="1452" WIDTH="1273" HEIGHT="52">
+            <Shape><Polygon POINTS="1954 1490 1954 1504 3223 1496 3225 1481 3219 1452 1952 1459 1954 1490"/></Shape>
+	    <String CONTENT="depte, el o de_u redre a·l deptor e deu l'en donar gadaing se-" HPOS="1952" VPOS="1452" WIDTH="1273" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_072b34c5" TAGREFS="LT2329" BASELINE="1959 1532 3227 1525" HPOS="1956" VPOS="1496" WIDTH="1269" HEIGHT="56">
+            <Shape><Polygon POINTS="1958 1531 1958 1552 3223 1541 3225 1523 3219 1496 1956 1502 1958 1531"/></Shape>
+	    <String CONTENT="gun l'usatge de_ la te_r_ra, si aquel usatges non es contr_a_ lei," HPOS="1956" VPOS="1496" WIDTH="1269" HEIGHT="56"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_b2d905a8" TAGREFS="LT2329" BASELINE="1959 1565 3181 1561" HPOS="1956" VPOS="1535" WIDTH="1224" HEIGHT="46">
+            <Shape><Polygon POINTS="1958 1564 1958 1581 3178 1581 3180 1560 3174 1535 1956 1537 1958 1564"/></Shape>
+	    <String CONTENT="si·l depteire es tals om qu_i_ sol penre gadaing de son aue_r_." HPOS="1956" VPOS="1535" WIDTH="1224" HEIGHT="46"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_9732860d" TAGREFS="LT2329" BASELINE="1958 1603 3228 1596" HPOS="1954" VPOS="1566" WIDTH="1273" HEIGHT="52">
+            <Shape><Polygon POINTS="1956 1601 1956 1616 3223 1618 3227 1595 3221 1566 1954 1570 1956 1601"/></Shape>
+	    <String CONTENT="atrestals dreiz es, anqu_e_ra non despendes lo credeire aco qu_e_" HPOS="1954" VPOS="1566" WIDTH="1273" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_d5680917" TAGREFS="LT2329" BASELINE="1959 1640 3217 1632" HPOS="1956" VPOS="1605" WIDTH="1259" HEIGHT="48">
+            <Shape><Polygon POINTS="1958 1638 1958 1653 3213 1649 3215 1630 3209 1605 1956 1612 1958 1638"/></Shape>
+	    <String CONTENT="sobret de son depte, cora el uendet la peinora, si el fon en" HPOS="1956" VPOS="1605" WIDTH="1259" HEIGHT="48" WC="0.985246231158574"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_061b6a8f" TAGREFS="LT2329" BASELINE="1960 1675 3213 1671" HPOS="1956" VPOS="1643" WIDTH="1255" HEIGHT="43">
+            <Shape><Polygon POINTS="1958 1674 1958 1686 3209 1684 3211 1669 3205 1643 1956 1645 1958 1674"/></Shape>
+	    <String CONTENT="tardame_n_t de rendre aco a·l deptor. en tardame_n_t es ente_n_dut" HPOS="1956" VPOS="1643" WIDTH="1255" HEIGHT="43"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_af0cbcfd" TAGREFS="LT2329" BASELINE="1960 1715 3213 1708" HPOS="1956" VPOS="1678" WIDTH="1255" HEIGHT="49">
+            <Shape><Polygon POINTS="1958 1713 1958 1727 3209 1725 3211 1707 3205 1678 1956 1684 1958 1713"/></Shape>
+	    <String CONTENT="qu_e_ el sia, si el non_ o redet, can_t om li o de_mandet. mas si·l" HPOS="1956" VPOS="1678" WIDTH="1255" HEIGHT="49"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a6385a1e" TAGREFS="LT2329" BASELINE="1960 1751 3228 1745" HPOS="1956" VPOS="1717" WIDTH="1271" HEIGHT="47">
+            <Shape><Polygon POINTS="1958 1750 1958 1764 3225 1764 3227 1744 3221 1717 1956 1721 1958 1750"/></Shape>
+	    <String CONTENT="cr_e_deire pr_e_stet ad altre aco qu_e_ li sobret a son depte de la" HPOS="1956" VPOS="1717" WIDTH="1271" HEIGHT="47"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_11058068" TAGREFS="LT2329" BASELINE="1959 1785 3212 1781" HPOS="1956" VPOS="1754" WIDTH="1255" HEIGHT="44">
+            <Shape><Polygon POINTS="1958 1783 1958 1798 3209 1793 3211 1779 3205 1754 1956 1756 1958 1783"/></Shape>
+	    <String CONTENT="uenda de la peinora, el o deu rendre a·l deptor ab aqu_e_l ga-" HPOS="1956" VPOS="1754" WIDTH="1255" HEIGHT="44"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_be6adc95" TAGREFS="LT2329" BASELINE="1956 1824 3212 1818" HPOS="1952" VPOS="1789" WIDTH="1259" HEIGHT="48">
+            <Shape><Polygon POINTS="1954 1822 1954 1837 3209 1833 3211 1816 3205 1789 1952 1793 1954 1822"/></Shape>
+	    <String CONTENT="daing qu_e_ el pr_e_s d'altr_e_. §3. si·l cr_e_deire uendet la ca_u_s_a" HPOS="1952" VPOS="1789" WIDTH="1259" HEIGHT="48"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_2cc1dbc4" TAGREFS="LT2329" BASELINE="1958 1862 3228 1854" HPOS="1954" VPOS="1824" WIDTH="1273" HEIGHT="50">
+            <Shape><Polygon POINTS="1956 1860 1956 1874 3225 1868 3227 1853 3221 1824 1954 1831 1956 1860"/></Shape>
+	    <String CONTENT="que el auia em peinora, e·l depteire diz qu_e_ ella non_ fo uen-" HPOS="1954" VPOS="1824" WIDTH="1273" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_1a582771" TAGREFS="LT2329" BASELINE="1958 1899 3231 1891" HPOS="1954" VPOS="1862" WIDTH="1275" HEIGHT="49">
+            <Shape><Polygon POINTS="1956 1897 1956 1911 3227 1905 3229 1891 3223 1862 1954 1866 1956 1897"/></Shape>
+	    <String CONTENT="duda dreitame_n_t, lo cr_e_deire de_ura iurar qu_e_ el uendet aquel-" HPOS="1954" VPOS="1862" WIDTH="1275" HEIGHT="49"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_326067a8" TAGREFS="LT2329" BASELINE="1959 1938 3213 1930" HPOS="1956" VPOS="1903" WIDTH="1255" HEIGHT="47">
+            <Shape><Polygon POINTS="1958 1936 1958 1950 3209 1944 3211 1928 3205 1903 1956 1909 1958 1936"/></Shape>
+	    <String CONTENT="la peinora tan_t cum el pog sens engan. e poiss qu_e_ el o aura" HPOS="1956" VPOS="1903" WIDTH="1255" HEIGHT="47"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_26454b19" TAGREFS="LT2329" BASELINE="1962 1977 3192 1968" HPOS="1958" VPOS="1938" WIDTH="1232" HEIGHT="50">
+            <Shape><Polygon POINTS="1960 1975 1960 1988 3188 1986 3190 1967 3184 1938 1958 1946 1960 1975"/></Shape>
+	    <String CONTENT="jurat, de_u rendre a·l deptor aco qu_e_ el pr_e_s de_ la penora o" HPOS="1958" VPOS="1938" WIDTH="1232" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_621ae401" TAGREFS="LT2329" BASELINE="1959 2011 3202 2007" HPOS="1956" VPOS="1979" WIDTH="1244" HEIGHT="44">
+            <Shape><Polygon POINTS="1958 2010 1958 2023 3198 2019 3200 2006 3194 1979 1956 1981 1958 2010"/></Shape>
+	    <String CONTENT="oltra son depte. §4. mas si·l / credeire reten la peinora" HPOS="1956" VPOS="1979" WIDTH="1244" HEIGHT="44"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_3d829fa2" TAGREFS="LT2329" BASELINE="1958 2050 3173 2043" HPOS="1954" VPOS="2015" WIDTH="1218" HEIGHT="47">
+            <Shape><Polygon POINTS="1956 2048 1956 2062 3169 2056 3172 2041 3165 2015 1954 2019 1956 2048"/></Shape>
+	    <String CONTENT="ops si cum es dit de_ sobr_e_, lo iutgues_ deu esgardar, si la" HPOS="1954" VPOS="2015" WIDTH="1218" HEIGHT="47"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_5ce96650" TAGREFS="LT2329" BASELINE="1958 2088 3253 2081" HPOS="1954" VPOS="2048" WIDTH="1298" HEIGHT="53">
+            <Shape><Polygon POINTS="1956 2087 1956 2101 3250 2097 3252 2079 3246 2048 1954 2056 1956 2087"/></Shape>
+	    <String CONTENT="peinora ual meinz o mais qu_e_ non_ es lo deptes. e si el conoiss" HPOS="1954" VPOS="2048" WIDTH="1298" HEIGHT="53"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_33b8a3de" TAGREFS="LT2329" BASELINE="1960 2124 3213 2117" HPOS="1956" VPOS="2087" WIDTH="1255" HEIGHT="49">
+            <Shape><Polygon POINTS="1958 2122 1958 2136 3209 2130 3211 2116 3205 2087 1956 2091 1958 2122"/></Shape>
+	    <String CONTENT="qu_e_ la peinora ual plu_s_ qu_e_ non es lo deptes, deu faire ren-" HPOS="1956" VPOS="2087" WIDTH="1255" HEIGHT="49"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_27b605e0" TAGREFS="LT2329" BASELINE="1958 2160 3214 2160" HPOS="1956" VPOS="2128" WIDTH="1257" HEIGHT="50">
+            <Shape><Polygon POINTS="1956 2159 1956 2172 3211 2178 3213 2159 3211 2128 1956 2130 1956 2159"/></Shape>
+	    <String CONTENT="dre a·l deptor tant cum la peinora ual mais de·l depte. e si" HPOS="1956" VPOS="2128" WIDTH="1257" HEIGHT="50"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_46b09a25" BASELINE="2533 2139 2525 2161" HPOS="2514" VPOS="2134" WIDTH="37" HEIGHT="25">
+            <Shape><Polygon POINTS="2545 2159 2551 2145 2530 2139 2518 2134 2514 2153 2524 2159 2533 2159 2545 2159"/></Shape>
+	    <String CONTENT="" HPOS="2514" VPOS="2134" WIDTH="37" HEIGHT="25"/>
+          </TextLine>
+
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="600" VPOS="165" WIDTH="550" HEIGHT="48" ID="eSc_textblock_d6a3be41" TAGREFS="BT6872">
+          <Shape><Polygon POINTS="617 165 1145 170 1150 208 611 213 600 181 617 165"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="1387" VPOS="165" WIDTH="131" HEIGHT="120" ID="eSc_textblock_06f8e1cf" TAGREFS="BT6872">
+          <Shape><Polygon POINTS="1451 165 1518 170 1518 268 1398 285 1387 242 1426 224 1431 170 1451 165"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="2461" VPOS="165" WIDTH="379" HEIGHT="48" ID="eSc_textblock_e65bfc7e" TAGREFS="BT6872">
+          <Shape><Polygon POINTS="2483 165 2823 165 2840 202 2466 213 2461 170 2483 165"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="3094" VPOS="159" WIDTH="203" HEIGHT="120" ID="eSc_textblock_4655478e" TAGREFS="BT6872">
+          <Shape><Polygon POINTS="3202 159 3275 170 3258 219 3297 231 3297 274 3106 279 3094 242 3176 220 3172 181 3202 159"/></Shape>
+          
+        </TextBlock>
+        
+
+        
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

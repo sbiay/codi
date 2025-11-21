@@ -1,0 +1,82 @@
+<alto xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.loc.gov/standards/alto/ns-v4#" xsi:schemaLocation="http://www.loc.gov/standards/alto/ns-v4# http://www.loc.gov/standards/alto/v4/alto-4-2.xsd">
+  <Description>
+    <MeasurementUnit>pixel</MeasurementUnit>
+    <sourceImageInformation>
+      <fileName>liv-09-256.jpg</fileName>
+      
+    </sourceImageInformation>
+  </Description>
+  
+  <Tags>
+    <OtherTag ID="BT7327" LABEL="text" DESCRIPTION="block type text"/><OtherTag ID="BT4" LABEL="Illustration" DESCRIPTION="block type Illustration"/><OtherTag ID="BT3" LABEL="Commentary" DESCRIPTION="block type Commentary"/><OtherTag ID="BT2" LABEL="Main" DESCRIPTION="block type Main"/><OtherTag ID="BT1" LABEL="Title" DESCRIPTION="block type Title"/>
+    <OtherTag ID="LT2424" LABEL="default" DESCRIPTION="line type default"/>
+  </Tags>
+  
+  <Layout>
+    <Page WIDTH="3507" HEIGHT="2480" PHYSICAL_IMG_NR="7" ID="eSc_dummypage_">
+      <PrintSpace HPOS="0" VPOS="0" WIDTH="3507" HEIGHT="2480">
+        
+        <TextBlock HPOS="297" VPOS="451" WIDTH="1001" HEIGHT="225" ID="eSc_textblock_25ef82b9" TAGREFS="BT7327">
+          <Shape><Polygon POINTS="876 451 1167 457 1189 501 1270 523 1298 573 1292 621 1242 676 297 670 303 462 876 451"/></Shape>
+          
+          
+          <TextLine ID="eSc_line_b5c1659b" TAGREFS="LT2424" BASELINE="304 490 1168 483" HPOS="303" VPOS="454" WIDTH="865" HEIGHT="53">
+            <Shape><Polygon POINTS="1163 458 822 454 821 454 819 454 804 461 782 456 781 456 779 456 303 465 304 490 304 501 646 507 647 507 649 507 650 507 650 505 651 505 653 502 658 497 767 502 778 502 779 502 786 502 881 496 917 502 919 502 920 502 923 502 981 496 990 502 990 504 992 504 993 504 994 504 1010 502 1073 497 1165 502 1168 483 1165 461 1163 458"/></Shape>
+	    <String CONTENT=" nauarror_u_m_    pueror_u_m_" HPOS="303" VPOS="454" WIDTH="865" HEIGHT="53"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_a86ef6e7" TAGREFS="LT2424" BASELINE="301 544 1252 537" HPOS="300" VPOS="512" WIDTH="952" HEIGHT="52">
+            <Shape><Polygon POINTS="1242 515 708 512 706 512 300 522 301 544 301 556 403 556 413 564 414 564 416 564 417 564 479 556 491 555 516 556 611 563 613 563 768 556 891 552 954 558 992 560 993 560 1019 558 1078 551 1251 558 1252 537 1249 516 1242 515"/></Shape>
+	    <String CONTENT="   mor_u_m_    honor_u_m_" HPOS="300" VPOS="512" WIDTH="952" HEIGHT="52"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_785673dd" TAGREFS="LT2424" BASELINE="305 600 1289 593" HPOS="304" VPOS="563" WIDTH="985" HEIGHT="57">
+            <Shape><Polygon POINTS="305 600 305 611 785 610 796 618 797 618 799 618 800 620 886 620 886 618 928 608 931 608 939 608 1089 617 1091 617 1288 606 1289 593 1285 567 1205 570 1193 567 1169 563 1168 563 1167 563 1146 569 1139 570 1138 569 1131 563 1129 563 1128 563 1127 563 1023 570 992 571 989 570 975 564 974 564 972 564 892 571 872 573 857 571 793 566 792 566 790 566 766 573 752 566 751 566 749 566 748 566 727 573 700 566 698 566 697 566 695 566 662 574 660 574 655 574 566 567 564 567 563 567 540 574 501 567 500 567 498 567 497 567 489 575 472 569 471 569 316 569 315 569 314 569 312 569 304 574 305 600"/></Shape>
+	    <String CONTENT="    in_teger absco_n_d_i_t_ " HPOS="304" VPOS="563" WIDTH="985" HEIGHT="57"/>
+          </TextLine>
+
+          
+          
+          <TextLine ID="eSc_line_c2479372" TAGREFS="LT2424" BASELINE="304 655 1244 650" HPOS="303" VPOS="622" WIDTH="941" HEIGHT="54">
+            <Shape><Polygon POINTS="304 655 304 668 537 676 538 676 638 668 640 668 643 668 701 675 702 675 756 668 963 673 964 673 1244 665 1244 650 1241 629 1008 622 1007 622 1005 622 978 629 801 624 800 624 763 631 391 626 389 626 303 633 304 655"/></Shape>
+	    <String CONTENT=" hominum_   recreatu_r_  " HPOS="303" VPOS="622" WIDTH="941" HEIGHT="54"/>
+          </TextLine>
+
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="931" VPOS="1642" WIDTH="278" HEIGHT="230" ID="eSc_textblock_f71fda56" TAGREFS="BT7327">
+          <Shape><Polygon POINTS="972 1642 1007 1647 996 1712 1019 1730 1182 1736 1209 1833 1150 1866 948 1872 931 1780 972 1642"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="1541" VPOS="225" WIDTH="82" HEIGHT="49" ID="eSc_textblock_70e01406" TAGREFS="BT7327">
+          <Shape><Polygon POINTS="1566 225 1623 231 1623 268 1547 274 1541 236 1566 225"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="2010" VPOS="815" WIDTH="1397" HEIGHT="743" ID="eSc_textblock_49c5abe5" TAGREFS="BT7327">
+          <Shape><Polygon POINTS="2692 815 3380 832 3385 891 3363 935 3396 975 3385 1139 3407 1256 3374 1355 3396 1394 3380 1481 3050 1503 2955 1552 2016 1558 2010 898 2086 887 2120 832 2692 815"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="2681" VPOS="2175" WIDTH="54" HEIGHT="149" ID="eSc_textblock_8fd403c3" TAGREFS="BT7327">
+          <Shape><Polygon POINTS="2735 2175 2724 2313 2703 2324 2687 2313 2681 2215 2692 2187 2735 2175"/></Shape>
+          
+        </TextBlock>
+        
+        <TextBlock HPOS="2466" VPOS="655" WIDTH="495" HEIGHT="137" ID="eSc_textblock_340f98cc" TAGREFS="BT7327">
+          <Shape><Polygon POINTS="2502 655 2944 655 2961 726 2835 748 2780 792 2488 726 2466 672 2502 655"/></Shape>
+          
+        </TextBlock>
+        
+
+        
+      </PrintSpace>
+    </Page>
+  </Layout>
+</alto>

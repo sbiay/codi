@@ -1,0 +1,23 @@
+<gl>
+   <t type =""/>
+   <id></id>
+   <zitf></zitf>
+   <an></an>
+   <txt>
+      <pb n="001r" facs="https://nubis-iiif.bis-sorbonne.fr/iiif/2/ark_15733_zp9%2Fark_15733_kbx8%2FBIS_00_00878_0009.jpg/full/full/0/default.jpg"/>
+      <cb n="a"/>
+      <div type="book" n="1">
+         <div type="chapter" n="I">
+            <div type="paragraph" n="1">
+               de totas las causas que sunt e·l mun, si sunt maiors e plus fant adonrar aquellas qui a Deu apertenunt. e per aco deuem dire primas de fe e de Trinitat, las cals doas causas pertenunt mais a Deu que negunas autras causas.
+            </div>
+            <div type="paragraph" n="2">
+               aquestas doas causas, zo es fes e Trinitaz si deuunt esser gardadas e tengudas a toz homes de·l mun segun aco que ellas forunt ordenadas en quatre cocilis: l'uns fon tenguz en Constantinopol, li autre en Calcedonia, li autre in Epheso, li autre e Nicena. 
+            </div>
+            <div type="paragraph" n="3">
+               e per aco car aquestas doas causas tant sunt saintas e dignas, no·n deu nuillz om desputar poblament, quar molt ome en cairion tost en error. e queque onquas om dira ni fara encontra aquo que nos auem dit desobres, gran pena en aura segun la qualitat de /<!--Baliser les sauts de colonnes ?--> la persona: si es cauallers, el pert sa cauaillairia si es clergues, pert son orden, si es sers, pert la testa.
+            </div>
+         </div>
+      </div>
+   </txt>
+</gl>
